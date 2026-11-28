@@ -22,7 +22,7 @@ starledger-validation-state`, so production's `starledger-state` (the live
 ## 0. Preflight
 
 ```bash
-gh secret list --repo F-e-u-e-r/starledger   # expect STAR_SYNC_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+gh secret list --repo S-E-C-C/starledger   # expect STAR_SYNC_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
 ```
 
 The hourly schedule fires at **:17**. Run the sequence in one sub-hour window away
@@ -35,11 +35,11 @@ promptly, and in step 4 check `gh run list` for a `schedule` event.
 ## 1. Create the fixture repo (baseline: no repo URLs)
 
 ```bash
-gh repo create F-e-u-e-r/starledger-discovery-fixture --public \
+gh repo create S-E-C-C/starledger-discovery-fixture --public \
   --description "StarLedger notifier P2.5 validation fixture (temporary)" --add-readme
 
-sha=$(gh api repos/F-e-u-e-r/starledger-discovery-fixture/contents/README.md --jq .sha)
-gh api repos/F-e-u-e-r/starledger-discovery-fixture/contents/README.md -X PUT \
+sha=$(gh api repos/S-E-C-C/starledger-discovery-fixture/contents/README.md --jq .sha)
+gh api repos/S-E-C-C/starledger-discovery-fixture/contents/README.md -X PUT \
   -f message="baseline: no repositories" \
   -f content="$(printf '# StarLedger discovery fixture\n\nTemporary fixture for P2.5 notifier validation. Baseline: no repositories.\n' | base64)" \
   -f sha="$sha" -f branch=main
@@ -57,7 +57,7 @@ Create `config/notifier.yaml`:
 youtube:
   channels: []
 awesome_stars:
-  repository: F-e-u-e-r/starledger-discovery-fixture
+  repository: S-E-C-C/starledger-discovery-fixture
   ref: main
   paths:
     - README.md
@@ -79,7 +79,7 @@ git push origin main
 ## 3. Run 1 — baseline (expect: no delivery)
 
 ```bash
-gh workflow run notify.yml --repo F-e-u-e-r/starledger
+gh workflow run notify.yml --repo S-E-C-C/starledger
 sleep 5; gh run list --workflow=notify.yml -L 3
 gh run watch <run-id>     # or: gh run view <run-id> --log
 git fetch origin starledger-validation-state
@@ -92,13 +92,13 @@ Assert: run **exit 0**; **no** Telegram message; state shows
 ## 4. Add one URL → Run 2 — deliver (expect: exactly one Telegram)
 
 ```bash
-sha=$(gh api repos/F-e-u-e-r/starledger-discovery-fixture/contents/README.md --jq .sha)
-gh api repos/F-e-u-e-r/starledger-discovery-fixture/contents/README.md -X PUT \
+sha=$(gh api repos/S-E-C-C/starledger-discovery-fixture/contents/README.md --jq .sha)
+gh api repos/S-E-C-C/starledger-discovery-fixture/contents/README.md -X PUT \
   -f message="add one repo" \
   -f content="$(printf '# StarLedger discovery fixture\n\nValidation: one repository.\n\n- https://github.com/octocat/Hello-World\n' | base64)" \
   -f sha="$sha" -f branch=main
 
-gh workflow run notify.yml --repo F-e-u-e-r/starledger
+gh workflow run notify.yml --repo S-E-C-C/starledger
 sleep 5; gh run list --workflow=notify.yml -L 3   # confirm the newest run is event=workflow_dispatch
 gh run watch <run-id>
 git fetch origin starledger-validation-state
@@ -115,7 +115,7 @@ delivery in a dispatch run, add a second URL and re-dispatch.)
 ## 5. Run 3 — replay (expect: no duplicate)
 
 ```bash
-gh workflow run notify.yml --repo F-e-u-e-r/starledger
+gh workflow run notify.yml --repo S-E-C-C/starledger
 sleep 5; gh run watch <run-id>
 git fetch origin starledger-validation-state
 git show origin/starledger-validation-state:notifier-state.json
@@ -148,7 +148,7 @@ git commit -m "test(notifier): remove P2.5 validation config"
 git push origin main                                   # notifier returns to maguowei default
 
 git push origin --delete starledger-validation-state    # drop isolated validation state
-gh repo delete F-e-u-e-r/starledger-discovery-fixture --yes   # or: gh repo edit ... --visibility private
+gh repo delete S-E-C-C/starledger-discovery-fixture --yes   # or: gh repo edit ... --visibility private
 ```
 
 The `notify.yml` schedule was never changed; production resumes on
