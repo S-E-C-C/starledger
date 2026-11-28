@@ -6066,30 +6066,6 @@
       }
     },
     {
-      "node_id": "R_kgDOO1-onw",
-      "category": "ai-ml",
-      "tags": [
-        "ai-agents",
-        "documentation",
-        "llm"
-      ],
-      "summary": "WFGY 5.0 Polaris Protocol is a staged open-source release offering a governed protocol layer for AI reasoning, retrieval-augmented generation, and agents. It bundles the Problem Map troubleshooting atlas, portable protocol components, and reproducibility materials for building structured language systems.",
-      "source": {
-        "kind": "readme",
-        "readme_path": "README.md",
-        "readme_oid": "193a11760cf62a7463a6dfd98d7a1caf7d3b2abb",
-        "repo_metadata_sha256": "f6bc745c4fdfbb2d8ea9eaf8272e52e419c79a708b2e6f1081046aea8f22af43",
-        "fingerprint": "b8e889efaf0bb9d506eda1463c510e7bc886a2ad93243808badfabf4d15e19b1"
-      },
-      "generation": {
-        "executor_kind": "claude-routine",
-        "execution_profile_version": "agent-v1",
-        "model_label": "informational-only",
-        "prompt_version": "classify-v1",
-        "generated_at": "2026-07-17T15:22:45Z"
-      }
-    },
-    {
       "node_id": "R_kgDOO3BfkQ",
       "category": "ai-ml",
       "tags": [
