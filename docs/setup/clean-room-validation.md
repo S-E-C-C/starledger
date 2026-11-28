@@ -2,7 +2,7 @@
 
 A clean-room test proves a brand-new repo can deploy StarLedger from zero using
 **only user-owned tokens** — no personal artifact copied, no hidden dependency on
-`F-e-u-e-r/starledger`, no central service key, no pre-seeded state branch. Run
+`S-E-C-C/starledger`, no central service key, no pre-seeded state branch. Run
 this once before publishing the template and after any change to the builder
 allowlist.
 
@@ -68,7 +68,7 @@ config/notifier.yaml`, then `pnpm setup:doctor --telegram` and
 
 ```text
 [ ] No personal artifact copied (stars.json / ai-annotations*.json absent until first run)
-[ ] No hidden dependency on F-e-u-e-r/starledger
+[ ] No hidden dependency on S-E-C-C/starledger
 [ ] No central service key needed (only STAR_SYNC_TOKEN for the base deploy)
 [ ] No state branch required before the first run
 [ ] Dashboard works before AI
@@ -87,16 +87,16 @@ the maintainer, not by CI:
 pnpm template:build --out ../starledger-template --verify
 
 # 2. Create the repo and push (gh CLI; or create it in the UI first).
-gh repo create F-e-u-e-r/starledger-template --public \
+gh repo create S-E-C-C/starledger-template --public \
   --description "StarLedger template: deploy your own GitHub stars dashboard."
 cd ../starledger-template
 git init && git add -A && git commit -m "chore(template): initial sanitized template"
 git branch -M main
-git remote add origin git@github.com:F-e-u-e-r/starledger-template.git
+git remote add origin git@github.com:S-E-C-C/starledger-template.git
 git push -u origin main
 
 # 3. Mark it as a GitHub *template repository*.
-gh repo edit F-e-u-e-r/starledger-template --template
+gh repo edit S-E-C-C/starledger-template --template
 ```
 
 Then run section **B** against a repo created from it to confirm the published

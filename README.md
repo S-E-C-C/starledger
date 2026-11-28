@@ -2,7 +2,7 @@
 
 **Self-owned GitHub-stars dashboard and fail-closed export pipeline — static, no backend, no key custody.**
 
-![status](https://img.shields.io/badge/status-ACTIVE-7aa2ff) [![version](https://img.shields.io/badge/version-v1.3.0--alpha.1-orange)](https://github.com/F-e-u-e-r/starledger/releases/tag/v1.3.0-alpha.1) [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) · [Live dashboard →](https://f-e-u-e-r.github.io/starledger/)
+![status](https://img.shields.io/badge/status-ACTIVE-7aa2ff) [![version](https://img.shields.io/badge/version-v1.3.0--alpha.1-orange)](https://github.com/S-E-C-C/starledger/releases/tag/v1.3.0-alpha.1) [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) · [Live dashboard →](https://s-e-c-c.github.io/starledger/)
 
 StarLedger is an alpha-stage, self-owned GitHub stars dashboard and discovery workflow. It exports your stars into one canonical dataset, publishes a static dashboard on GitHub Pages, and optionally adds a Telegram notifier, AI classification and a discovery inbox — all on infrastructure you own, using only your own tokens.
 

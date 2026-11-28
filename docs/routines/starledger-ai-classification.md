@@ -12,7 +12,7 @@ the executor contract and gate architecture.
 | Platform          | Anthropic cloud routine (CCR), not a GitHub Action                                |
 | Trigger id        | `trig_01LGJsFiiqeBtc8rwAstqHVh`                                                   |
 | Environment       | `env_01YYRSaVtnhcWGwrhj7AEvQ5` (StarLedger AI Classifier)                         |
-| Source repo       | `https://github.com/F-e-u-e-r/starledger`                                         |
+| Source repo       | `https://github.com/S-E-C-C/starledger`                                           |
 | Model             | `claude-opus-4-8`                                                                 |
 | Schedule          | `17 * * * *` UTC (hourly, off :00). May relax to daily once the backlog is small. |
 | `allowed_tools`   | `Bash`, `Read`, `Write`, `Edit`, `Glob`, `Grep` (no `WebFetch`/`WebSearch`)       |
@@ -72,7 +72,7 @@ unverified here).
 ```text
 You are running the StarLedger P3 AI classification executor as a scheduled Claude Routine.
 
-Repository: F-e-u-e-r/starledger
+Repository: S-E-C-C/starledger
 Base branch: main
 Executor kind: claude-routine
 

@@ -12,7 +12,7 @@ executor.
 
 > This is the reusable template. It ships clean — with example configs and setup
 > checks, not anyone else's data. Generated from
-> [`F-e-u-e-r/starledger`](https://github.com/F-e-u-e-r/starledger) by
+> [`S-E-C-C/starledger`](https://github.com/S-E-C-C/starledger) by
 > `pnpm template:build`.
 
 ## Quick start
