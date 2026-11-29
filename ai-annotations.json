@@ -148,6 +148,30 @@
       }
     },
     {
+      "node_id": "MDEwOlJlcG9zaXRvcnk1NDE3MzU5Mw==",
+      "category": "developer-tools",
+      "tags": [
+        "documentation",
+        "frontend",
+        "testing"
+      ],
+      "summary": "Storybook is a frontend workshop for building, documenting, and testing UI components in isolation. Teams use it for UI development, testing, and documentation across frameworks such as React, Vue, Angular, Svelte, and web components, with addons and tooling to render and review components outside the application.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "0d85d5e19c4af390bbb4032e2f6a0768136d2676",
+        "repo_metadata_sha256": "ec06169f864f2ecde513ca952cfdf71a4bd3f05860c5005d615112edb00a0655",
+        "fingerprint": "84a49ae52e9c5a2736690a27bc767e3ace4236ea7e19824a8cea654ffcef2469"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": "informational-only",
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T15:23:56Z"
+      }
+    },
+    {
       "node_id": "MDEwOlJlcG9zaXRvcnk1NDM0Njc5OQ==",
       "category": "education-reference",
       "tags": [
@@ -482,6 +506,28 @@
       }
     },
     {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxMTg4NTg3Mzk=",
+      "category": "education-reference",
+      "tags": [
+        "documentation"
+      ],
+      "summary": "A curated reference collection of laws, theories, principles, and patterns relevant to software developers and technologists, including entries such as Conway’s Law, Moore’s Law, and the Unix Philosophy. Each entry gives a short explanation with examples, and the material is available in several translated versions.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "4c484246d91a4cd5585037018d7b9f8817d30972",
+        "repo_metadata_sha256": "c31d96feafe2dc3106d4f0cf869df8d1ea7d3ac2e23d42f66095bcf93273e538",
+        "fingerprint": "d714d1d20d3db4cde269e540cd061b6f9624f86e4742df29ef45fb5ee8e1fb55"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": "informational-only",
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T15:23:56Z"
+      }
+    },
+    {
       "node_id": "MDEwOlJlcG9zaXRvcnkxMjEyOTIy",
       "category": "security-privacy",
       "tags": [
@@ -527,6 +573,29 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-15T09:22:55Z"
+      }
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxMzEyMTI2Mzg=",
+      "category": "security-privacy",
+      "tags": [
+        "containers",
+        "kubernetes"
+      ],
+      "summary": "gVisor is an application kernel, written in the memory-safe Go language, that provides a strong isolation layer between running applications and the host operating system. It includes an OCI runtime called runsc that integrates with Docker and Kubernetes to run sandboxed containers while reducing the host kernel surface exposed to applications.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "acb96453c7d28ba897d6a3eeb68634dcb4d5281b",
+        "repo_metadata_sha256": "fb86febd1be43faadb0081659c1210b5293b99e34c9e11aff820decd675aec70",
+        "fingerprint": "d0e038caf34352e85d0e9b0f12c2091dc9782c8d8c655c3575fd198a5a71d0cf"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": "informational-only",
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T15:23:56Z"
       }
     },
     {
@@ -604,6 +673,31 @@
       }
     },
     {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxNTY3NjgzMjY=",
+      "category": "libraries-frameworks",
+      "tags": [
+        "backend",
+        "library",
+        "message-queue",
+        "real-time"
+      ],
+      "summary": "Watermill is a Go library for building event-driven applications and working efficiently with message streams. It supports event sourcing, CQRS, and RPC over messages, with pluggable publish/subscribe backends such as Kafka, RabbitMQ, NATS, HTTP, and PostgreSQL, plus middlewares and plugins for resilient message processing.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "b3e35910447f80d63cb09bfa44202887f2bbc007",
+        "repo_metadata_sha256": "dec26d2d92119592cc222d38168e690e360a415ef090141c82bab1e676c68554",
+        "fingerprint": "eb2bbcf6f63f7cd812cee12925ee95c14c19e41e33ad227f5e1dfda16007d8a6"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": "informational-only",
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T15:23:56Z"
+      }
+    },
+    {
       "node_id": "MDEwOlJlcG9zaXRvcnkxNTYzNDk4MQ==",
       "category": "libraries-frameworks",
       "tags": [
@@ -624,6 +718,32 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-09-16T10:24:16Z"
+      }
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxNTczOTc1ODM=",
+      "category": "developer-tools",
+      "tags": [
+        "api",
+        "graphql",
+        "library",
+        "rest-api",
+        "testing"
+      ],
+      "summary": "Mock Service Worker is an API mocking library for JavaScript that intercepts requests at the network level, in the browser via the Service Worker API and in Node.js. It uses Express-like routing to match requests and return mock responses, so application code and tests can run without being aware that the API is mocked.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "8b296a3055df83aef51d55aab8870b20fc9bac52",
+        "repo_metadata_sha256": "4b7b833422031f3c1e5a4de9acd2e3d91a92c640204c92a3f7c68432d77a7e55",
+        "fingerprint": "9099dbb43d067ce25c5bb0406fa8402674b52602228c5dd4c432d0d72f28a9c0"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": "informational-only",
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T15:23:56Z"
       }
     },
     {
