@@ -13,42 +13,6 @@
   "pending": [],
   "deliveries": [
     {
-      "notification_key": "awesome_stars:longbridge/gpui-component:R_kgDOMI8ZRg",
-      "status": "sent",
-      "completed_at": "2026-08-31T13:58:29.633Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:omacom/omarchy:R_kgDOO0Cobg",
-      "status": "sent",
-      "completed_at": "2026-08-31T13:58:29.633Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:pb33f/libopenapi:R_kgDOHrFZeg",
-      "status": "sent",
-      "completed_at": "2026-08-31T13:58:29.633Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:picomq/picomq:R_kgDOT0xK9Q",
-      "status": "sent",
-      "completed_at": "2026-08-31T13:58:29.633Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:tailscale/tailcat:R_kgDONHoN8A",
-      "status": "sent",
-      "completed_at": "2026-08-31T13:58:29.633Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:themartiano/try-omarchy:R_kgDOUB-pxA",
-      "status": "sent",
-      "completed_at": "2026-08-31T13:58:29.633Z",
-      "detail": null
-    },
-    {
       "notification_key": "awesome_stars:anthropics/sandbox-runtime:R_kgDOQFjJqA",
       "status": "sent",
       "completed_at": "2026-09-03T05:52:06.986Z",
