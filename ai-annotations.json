@@ -3037,6 +3037,31 @@
       }
     },
     {
+      "node_id": "R_kgDOJLUvbw",
+      "category": "devops-infrastructure",
+      "tags": [
+        "backend",
+        "message-queue",
+        "networking",
+        "real-time"
+      ],
+      "summary": "Apache Iggy is a message streaming platform written in Rust that supports persistent, high-throughput messaging over TCP, QUIC, and HTTP transports. It provides client SDKs for several languages, including JavaScript, Python, Java, and .NET.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "8548c679d64b5a235dd34ca39f0ee8da1862e788",
+        "repo_metadata_sha256": "9f4e900a622ae614c04f352cf5f77fb4ad71e8c3d8b0ac0a8192084a74dfe43b",
+        "fingerprint": "21cff4f71af8b5bbaa03b386e0f992eb244d89311e255d787e3570b8be2570b9"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T17:24:41Z"
+      }
+    },
+    {
       "node_id": "R_kgDOJQ_29Q",
       "category": "ai-ml",
       "tags": [
@@ -3604,6 +3629,32 @@
       }
     },
     {
+      "node_id": "R_kgDOKYf7eQ",
+      "category": "devops-infrastructure",
+      "tags": [
+        "containers",
+        "dashboard",
+        "logging",
+        "monitoring",
+        "observability"
+      ],
+      "summary": "A single Docker image that bundles a complete OpenTelemetry backend: the OpenTelemetry Collector, Prometheus for metrics, Tempo for traces, Loki for logs, Pyroscope for profiles, and Grafana for visualization. It is intended for development, demo, and testing environments rather than production.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "3df655a076d7c76a4a86f04aa5d13870dcc45e5a",
+        "repo_metadata_sha256": "b29c5b1ec7ca3914ec62db689f637dab48337a99ac500aa83fae81f2dd95aa37",
+        "fingerprint": "aaa01c42dd34ea83511a6d3453739e6f9e2003d8b294e2a1dec1640bd858036b"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T17:24:41Z"
+      }
+    },
+    {
       "node_id": "R_kgDOK_BP3Q",
       "category": "ai-ml",
       "tags": [
@@ -3800,6 +3851,32 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-16T06:22:12Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOKrDIpA",
+      "category": "libraries-frameworks",
+      "tags": [
+        "backend",
+        "database",
+        "library",
+        "message-queue",
+        "workflow"
+      ],
+      "summary": "River is a fast, transactional background job queue backed by Postgres or SQLite, with automatic retries, scheduling, unique jobs, and a web UI. It supports Go, Java, JavaScript/TypeScript, Ruby, and Rust, and its implementations are cross-compatible so a job enqueued in one language can be processed in another.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "docs/README.md",
+        "readme_oid": "d2f100c8aeca33720c5392315f31c47892f8baf6",
+        "repo_metadata_sha256": "97779c3314e24ee382cc64a206dc37aae5e7eac21ce850c39b7bc3ea7a4c8431",
+        "fingerprint": "e9c8b7106b2a68090f0d182d6bf3505f8b70293d39256aaf58b3451bdd4af19f"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T17:24:41Z"
       }
     },
     {
@@ -4237,6 +4314,31 @@
       }
     },
     {
+      "node_id": "R_kgDOLUsMbg",
+      "category": "libraries-frameworks",
+      "tags": [
+        "database",
+        "frontend",
+        "library",
+        "real-time"
+      ],
+      "summary": "PGlite is a WebAssembly build of Postgres packaged as a TypeScript client library, letting you run Postgres in the browser, Node.js, Bun, and Deno with no additional dependencies. It is around 3MB gzipped, can run in-memory or with persistence, and supports many Postgres extensions including pgvector and PostGIS.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "bf3a1809de711dbc986a3225026d098dbccbf634",
+        "repo_metadata_sha256": "0f3cab686290128cdf10c68716891dfea5380f22f9b37183d556d79c9521aab6",
+        "fingerprint": "8fb842ddb2f9207c333dd2716743919b52ae30b2c841c1733b65b57ecb8d309c"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T17:24:41Z"
+      }
+    },
+    {
       "node_id": "R_kgDOLWm5EQ",
       "category": "ai-ml",
       "tags": [
@@ -4362,6 +4464,29 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-23T08:25:13Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOLgEVQQ",
+      "category": "education-reference",
+      "tags": [
+        "documentation",
+        "markdown"
+      ],
+      "summary": "A Chinese translation of the book A Philosophy of Software Design, Second Edition by John Ousterhout. It presents software design principles for managing complexity by decomposing systems into deep modules, and is available to read online in both simplified and traditional Chinese.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "f98a481cb89d40741196521f0fbaef867ee78c6e",
+        "repo_metadata_sha256": "1d52d58cd89ceac10c319d1488eaa1b21bcf67075c0d5bce231106d03cf5cb18",
+        "fingerprint": "ef481e09dc01faef5227638e4cce7e951a58056feb557071bb442ab36357b419"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T17:24:41Z"
       }
     },
     {
