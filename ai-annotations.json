@@ -18320,6 +18320,32 @@
       }
     },
     {
+      "node_id": "R_kgDOSQ_WYA",
+      "category": "security-privacy",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "cli",
+        "llm",
+        "security-scanner"
+      ],
+      "summary": "An agent-powered vulnerability scanner that reviews an existing codebase to surface hard-to-find security issues. It runs in your own infrastructure, fans work across worker machines in parallel, resumes interrupted scans, and exports its findings as JSON or Markdown reports.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "a2e08b6b6c78a44f38533bbedc23ba9c5ceb2580",
+        "repo_metadata_sha256": "7cf754ca4c91a13a995a3d06218daf545568a7d8f86fc7baa97599538b9e2853",
+        "fingerprint": "596875eb2b2402870af786b643a0ca948a1ca0a3f7b20abf8c1bd82ab3a8aec6"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T20:23:57Z"
+      }
+    },
+    {
       "node_id": "R_kgDOSRUoTw",
       "category": "ai-ml",
       "tags": [
@@ -18775,6 +18801,33 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-21T19:22:47Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOScsbIw",
+      "category": "devops-infrastructure",
+      "tags": [
+        "ai-agents",
+        "authentication",
+        "containers",
+        "kubernetes",
+        "networking",
+        "orchestration"
+      ],
+      "summary": "A zero-trust, security-hardened Kubernetes runtime that sandboxes large numbers of agents and workloads in gVisor or microVM isolation. Each actor gets its own identity, networking, and storage, idle actors are snapshotted out of memory and restored on demand, and outbound traffic is mediated by an egress gateway that keeps credentials out of the sandbox.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "e05748f7124a8aacc73276c41c4a77063f876deb",
+        "repo_metadata_sha256": "4bc0f8f6f9d66308e74f3f9167df461de331daf4b1c090b098a8d8ec0050033e",
+        "fingerprint": "d6855851acf79fbdb2b1137109527c4132608b2071eb324471b45b865aa6b99e"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T20:23:57Z"
       }
     },
     {
@@ -19618,6 +19671,32 @@
       }
     },
     {
+      "node_id": "R_kgDOT2u-XQ",
+      "category": "ai-ml",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "desktop-app",
+        "gui",
+        "llm"
+      ],
+      "summary": "A local-first desktop workspace for running persistent AI agents such as Codex, Claude, Grok, and other coding assistants. Each agent gets its own workspace and conversation, and the app adds local task queues, managed file transfers, an embedded browser agents can control, and agent-to-agent messaging.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "06f34548ed8b2c1dfd919de40837327705158779",
+        "repo_metadata_sha256": "2c9e024df2925fa96abfbb8c4a318e7eef6efafe937fd2048523ebd1c3808391",
+        "fingerprint": "208f7e5f0bda3713b78b6f18afec4726639b862679877fcfab3dea2830bb87e6"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T20:23:57Z"
+      }
+    },
+    {
       "node_id": "R_kgDOT367kw",
       "category": "productivity-automation",
       "tags": [
@@ -20308,6 +20387,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-22T00:23:02Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOTPb-HQ",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "cli",
+        "terminal",
+        "tui"
+      ],
+      "summary": "A real web browser that runs inside your terminal, rendering Chromium pixels through the kitty graphics protocol. Built in Rust, it supports tabs, split panes, SSH remote browsing, and an agent-compatible command-line interface that lets coding agents open pages and interact with the web alongside you.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "68c26a488d07a6e2d005e842500bda9f5ee82322",
+        "repo_metadata_sha256": "2a7afdf80939d6a1c32a23aca0c4659b849b7a59e6542c939cd0da74e4c364f4",
+        "fingerprint": "3029dfcc0a7c6cba11980ef23aa0ccb0730f002d1a63520990bc6195e66da113"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T20:23:57Z"
       }
     },
     {
@@ -21516,6 +21620,31 @@
         "model_label": "informational-only",
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-22T07:23:24Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOTcCg9w",
+      "category": "productivity-automation",
+      "tags": [
+        "cli",
+        "desktop-app",
+        "machine-learning",
+        "productivity"
+      ],
+      "summary": "Local voice dictation for macOS, Windows, and Linux: hold a shortcut, speak, and it transcribes on-device and pastes into whatever app you are in. Transcription runs offline with downloadable speech models, keeps a searchable history, and includes a command-line tool and a read-only MCP server for meeting transcripts.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "f19b01c304281d6db5557ee86978b4768ae47b6e",
+        "repo_metadata_sha256": "fe76009d5e84f6d9c52807875d7775ceaded7e0fd6fd9376c419f856da77c150",
+        "fingerprint": "2481f652554687d77930413255f12b9a5bd3571ee83b69c64a4de5300c57a45f"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T20:23:57Z"
       }
     },
     {
