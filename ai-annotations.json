@@ -838,6 +838,31 @@
       }
     },
     {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxNjU2NzAzMDk=",
+      "category": "libraries-frameworks",
+      "tags": [
+        "caching",
+        "frontend",
+        "library",
+        "web-framework"
+      ],
+      "summary": "TanStack Router is a client-first, server-capable, fully type-safe router and full-stack framework for the web. It provides end-to-end type-safe routes, params, and loaders, schema-driven search params with validation, built-in caching, prefetching, and invalidation, and nested layouts, with TanStack Start adding server rendering and streaming.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "8ba204414205d5c25e1b9ac0aa7928c98da71924",
+        "repo_metadata_sha256": "794621aef9d85f660eebbc51064669a77c81f8d2b0b921a91e1fa92238748876",
+        "fingerprint": "f66ff5b80ef35fde05992745477107c46e8f4b73d9f84d745cd5a2d71b8a8725"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T16:24:38Z"
+      }
+    },
+    {
       "node_id": "MDEwOlJlcG9zaXRvcnkxNjk4Mzk4OTM=",
       "category": "security-privacy",
       "tags": [
@@ -882,6 +907,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-15T12:29:34Z"
+      }
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxNzc2NTk2Mjk=",
+      "category": "libraries-frameworks",
+      "tags": [
+        "backend",
+        "library",
+        "message-queue",
+        "sdk"
+      ],
+      "summary": "franz-go is a feature-complete, pure Go client library for Apache Kafka supporting versions from 0.8.0 through 4.4+. It handles producing, consuming, transactions, exactly-once semantics, group and share consumers, all compression and SASL mechanisms, and cluster administration, and works with Kafka, Redpanda, and other compatible brokers.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "e66c7a6f8186a67f9d4e37d41e63cddb43ea33f3",
+        "repo_metadata_sha256": "ee47c6bf1440aa665753d1e8f6edb250da8c1314b18b062d53d3b95305649482",
+        "fingerprint": "0cc1e4937742262328e50c43f809e69f43518142b5d5ff271fe2ecfe951ead92"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T16:24:38Z"
       }
     },
     {
@@ -1044,6 +1094,32 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-15T12:29:34Z"
+      }
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyMDc2NDUwODM=",
+      "category": "libraries-frameworks",
+      "tags": [
+        "caching",
+        "frontend",
+        "graphql",
+        "library",
+        "rest-api"
+      ],
+      "summary": "TanStack Query is an asynchronous state management library for fetching, caching, synchronizing, and updating server state on the web. It offers protocol-agnostic fetching for REST, GraphQL, and promises, plus refetching, pagination, infinite scroll, mutations, dependent queries, and prefetching across React, Solid, Svelte, and Vue.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "6b7bcbb71c5d7a68a6a50176725b757daaa6d544",
+        "repo_metadata_sha256": "4937fe904603e3b7fdc511bddbb6dba8da1146cd47e34f5b6cfb2550b6ee1218",
+        "fingerprint": "17af6d214d9dd4ea4ba47cf74e878fe8f2ab29d5ef6b91f9b1c922e863f71b00"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T16:24:38Z"
       }
     },
     {
@@ -2235,6 +2311,30 @@
       }
     },
     {
+      "node_id": "R_kgDOHiJ8Yg",
+      "category": "libraries-frameworks",
+      "tags": [
+        "desktop-app",
+        "gui",
+        "library"
+      ],
+      "summary": "gpui is a GPU-accelerated, open-source UI framework for Rust that combines immediate and retained rendering modes. It is described as cross-platform for building graphical desktop application interfaces.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "25f28057f18a0c723342a5a38bf4694b805873e9",
+        "repo_metadata_sha256": "fe532f053f42f42792f31c92dbcd1d74dd1cbc309e3b81f03957cc6cee386338",
+        "fingerprint": "b692a6fd3cf8075e6680a321074c57439afbccf81bd649efd4cedfb28da6f1e2"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T16:24:38Z"
+      }
+    },
+    {
       "node_id": "R_kgDOHl9dBA",
       "category": "developer-tools",
       "tags": [
@@ -2332,6 +2432,33 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-15T22:23:03Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOHxfVZA",
+      "category": "security-privacy",
+      "tags": [
+        "authentication",
+        "cli",
+        "encryption",
+        "kubernetes",
+        "security-scanner",
+        "self-hosted"
+      ],
+      "summary": "Infisical is an open-source security infrastructure platform for managing secrets, certificates and PKI, cryptographic keys, and privileged access, as well as AI agent credentials. It adds secret scanning to block committed secrets, secret rotation and syncing, a Kubernetes operator, SSO and RBAC access controls, audit logs, and self-hosting.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "a35a3d0ab31ae75a85e75e19e8c5e941c196212e",
+        "repo_metadata_sha256": "31c04b82f926b2b82d559e1df4608de77d3ab808ddb185b6e62cda996b6bd275",
+        "fingerprint": "8da640be9ae3ea312c860a43e82c053ea45be08173ecac27077b71a16d34a33b"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T16:24:38Z"
       }
     },
     {
