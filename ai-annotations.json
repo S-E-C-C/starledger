@@ -23701,6 +23701,32 @@
       }
     },
     {
+      "node_id": "R_kgDOUwkpPg",
+      "category": "developer-tools",
+      "tags": [
+        "desktop-app",
+        "editor",
+        "gui",
+        "terminal",
+        "theme"
+      ],
+      "summary": "Native macOS app that applies one theme across the desktop, terminals, editors, and command-line tools in a single step, changing the wallpaper, light or dark mode, and accent color. It previews every change before applying and can restore the original setup.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "6e2581b460d8dd333d15d608fc680a74e280898e",
+        "repo_metadata_sha256": "0213ccef83382400b8461ed1c9528092288164055bf011076069dffe123adab8",
+        "fingerprint": "928035e304f1a7764efe6a70d842f9125879cc061df146dd7f310151b4e5fe1b"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T22:23:52Z"
+      }
+    },
+    {
       "node_id": "R_kgDOUzUwHQ",
       "category": "libraries-frameworks",
       "tags": [
@@ -23723,6 +23749,33 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-10-11T15:23:23Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOV5nVxg",
+      "category": "data-analytics",
+      "tags": [
+        "library",
+        "logging",
+        "monitoring",
+        "observability",
+        "real-time",
+        "visualization"
+      ],
+      "summary": "Observability charting library for the Native Shell framework, offering time-series charts, log views, trace waterfalls, flame graphs, heatmaps, and a service map rendered on a native canvas, with an optional Rust backend for datasets of millions of points.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "6a5c7fada5b1d4be870006343ed906c080211e0a",
+        "repo_metadata_sha256": "e297f819ab8a6f8e3bdd1ca9cea2d53d27daf53bf25d400b508b473f48eaf495",
+        "fingerprint": "eedcf5a78a04313466aa89b2d16b0627f4a30fcec8dc72fd9f507e3c2eca39d1"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T22:23:52Z"
       }
     },
     {
@@ -23749,6 +23802,32 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-26T16:23:40Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVBjhVg",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "backend",
+        "cli",
+        "database",
+        "testing"
+      ],
+      "summary": "Lightweight, Postgres-compatible database runtime written in Rust that hosts thousands of isolated, disposable databases in one process. Each is minted in milliseconds with copy-on-write branching, aimed at AI agent sandboxes, CI jobs, and test or preview environments.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "7a888232e27a1bc89abb4f288d6429a421710231",
+        "repo_metadata_sha256": "6aee0b165f59f0742bbd8b6c6e9f464dd57fedc7cdb651f60cb256bbdcff6768",
+        "fingerprint": "2d0be139230fb599b122759c2ad943c84483c8405a11ed0fd7f6ae8920110c71"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T22:23:52Z"
       }
     },
     {
@@ -23874,6 +23953,59 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-10-30T12:56:08Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVMvknA",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "cli",
+        "desktop-app",
+        "gui",
+        "terminal"
+      ],
+      "summary": "Cross-platform desktop application for managing terminals and coding agents. It organizes work into spaces, tabs, and panes, shows which agents are working, blocked, or done, keeps terminals running after the window closes, and supports remote machines over SSH.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "1e80aa779daaf7079ebdafd8afcdf6fe01261c33",
+        "repo_metadata_sha256": "268fdaf220744e408c510c3bf07dd0891efabf5465e02ff4487faf4584b99d26",
+        "fingerprint": "3af33898ea2923c918a4ad1d41198d15193ba34089c8891c0d5efd9676865a3d"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T22:23:52Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVNLn-A",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "cli",
+        "documentation",
+        "markdown",
+        "terminal",
+        "tui"
+      ],
+      "summary": "Terminal application written in Rust for reading PDFs, Markdown, office files, and web articles, reviewing Git diffs and pull requests, sketching on a whiteboard, and reviewing a coding agent's plans, with support for terminal image protocols and text-to-speech.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "d79b7d2b58f611e583e8eaccd7a25267fed5a538",
+        "repo_metadata_sha256": "92a83c06a7cfa9b8fef628d81fe607f1f2e3fcc57d1eb554279564dfb0ad8421",
+        "fingerprint": "a3e173ea05e2abb055eb50c26aeaf41d5fc2c05092a091dfeec09ca49f9c799f"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T22:23:52Z"
       }
     },
     {
