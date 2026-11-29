@@ -13115,6 +13115,30 @@
       }
     },
     {
+      "node_id": "R_kgDORLtfbQ",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "desktop-app",
+        "orchestration"
+      ],
+      "summary": "T3 Code is an open-source control plane for coding agents, running tools such as Claude Code, Codex, and Cursor on your own machine behind one interface. It offers desktop, web, and mobile clients that share the same threads, lets you switch models mid-task, and includes built-in Git worktree, diff, commit, and pull request support.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "b3ad8bae49b70ae2043b2e274ac8b8b7923e02b8",
+        "repo_metadata_sha256": "c44cd3f8e03bf68458bffaac9a71d363c81c928e8dce7f35a03221df16230d5f",
+        "fingerprint": "5bda2bcafc37d935aa1432d5c18f578ef7279f765092883c0cc1bcf06115d73f"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T19:24:32Z"
+      }
+    },
+    {
       "node_id": "R_kgDORMH_tg",
       "category": "productivity-automation",
       "tags": [
@@ -13963,6 +13987,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-08-22T06:25:29Z"
+      }
+    },
+    {
+      "node_id": "R_kgDORUIU8w",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "cli",
+        "library"
+      ],
+      "summary": "agent-desktop is a Rust computer-use tool that lets AI agents see and operate desktop applications on macOS, Windows, and Linux through the OS accessibility tree. It returns the UI as JSON with a reference for each actionable element, so an agent can click or type without screenshots or pixel matching. It ships as a CLI and a C library and contains no model itself.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "85cd32431def7e05caf9f0c5fb1b14893a5d8745",
+        "repo_metadata_sha256": "c78fc584713d3542fdcd15eae165b5ea0ff5f783973587d0daac0075af7e840a",
+        "fingerprint": "c1933e9f1df03f1dba4e650a465d764e4bb50c832dbd37aba7ff685f8759ddc6"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T19:24:32Z"
       }
     },
     {
@@ -16591,6 +16640,31 @@
       }
     },
     {
+      "node_id": "R_kgDORutKXA",
+      "category": "education-reference",
+      "tags": [
+        "ai-agents",
+        "cli",
+        "documentation",
+        "frontend"
+      ],
+      "summary": "Modern Web Guidance is a set of agent skills that embed web platform expertise, best practices, and browser compatibility data into coding agents, steering them away from legacy patterns toward modern web APIs. Stewarded by the Chrome, Edge, Firefox, and MDN teams, it provides a CLI to search and retrieve guides and to scan a codebase for legacy patterns.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "07c719cb040f12bb1fbe2ac37919a60e885ae5aa",
+        "repo_metadata_sha256": "a9f393b3b64341e93a5fa70a6aaadde615ef3359390c34f9751d3b4fe9f56453",
+        "fingerprint": "abf649f0a0b21cb8aaa9f9423263ac8f7457c55aaad96372c0bd5b88bc15df67"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T19:24:32Z"
+      }
+    },
+    {
       "node_id": "R_kgDORvCTIg",
       "category": "developer-tools",
       "tags": [
@@ -17303,6 +17377,31 @@
       }
     },
     {
+      "node_id": "R_kgDOS2YqAg",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "plugin",
+        "workflow"
+      ],
+      "summary": "improve is an agent skill that audits any codebase and writes self-contained implementation plans for other agents to execute. It uses your most capable model to understand the code and specify the work, then hands execution to cheaper models, never implementing anything itself. It offers quick, deep, and focused audit modes and can publish plans as GitHub issues.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "17e41e80976356c4bacfa5b9f2e873b67d1fe554",
+        "repo_metadata_sha256": "b8368eec02b0ac09660aa41608ca09578d4492eabcf3e2d5e916e2502f631dd4",
+        "fingerprint": "f158b573ba1d4c29bc100c6af189d958b190e2a79c890b0d68746f41768bca43"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T19:24:32Z"
+      }
+    },
+    {
       "node_id": "R_kgDOS2nzLQ",
       "category": "ai-ml",
       "tags": [
@@ -17428,6 +17527,30 @@
         "model_label": "informational-only",
         "prompt_version": "classify-v1",
         "generated_at": "2026-08-10T07:35:30Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOS4xLOw",
+      "category": "productivity-automation",
+      "tags": [
+        "desktop-app",
+        "gui",
+        "productivity"
+      ],
+      "summary": "Vorssaint is a free, open-source macOS menu bar toolkit that replaces a dozen paid Mac utilities with a single icon, letting you install only the features you use. It provides per-app volume control, a system monitor, an improved app switcher, window snapping, Dock previews, clipboard history, and text snippets. It is built with Swift and SwiftUI and is private by default.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "9e2110f203c12850bbee819c0019dd9539de520a",
+        "repo_metadata_sha256": "ac424f89d9c5fe0a897e737c33ab4d82ce5e5a202fea98a69a37951f18720c34",
+        "fingerprint": "7a291354c65bb55e56b8b04de839e632e90d676afa4c2dcb942e8655b48322d6"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T19:24:32Z"
       }
     },
     {
