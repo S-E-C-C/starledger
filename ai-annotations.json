@@ -7410,6 +7410,33 @@
       }
     },
     {
+      "node_id": "R_kgDOP-v7JQ",
+      "category": "ai-ml",
+      "tags": [
+        "ai-agents",
+        "frontend",
+        "library",
+        "llm",
+        "real-time",
+        "sdk"
+      ],
+      "summary": "A type-safe, provider-agnostic TypeScript SDK for building AI applications. It supports streaming chat, tool calling, agents, structured outputs, and multimodal media generation across providers such as OpenAI, Anthropic, and Gemini, with native client bindings for React, Vue, Svelte, Solid, and Preact.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "89b0d153973c41c98c2822f146937c7d207115f9",
+        "repo_metadata_sha256": "1e7e8c4a00a54a50b19de2a8ec7912c032b53b5e5ab9c4b989b61b37aa9f01ca",
+        "fingerprint": "7ba844652480887d53056cacbc3070e53f18d5c2329e396b87e821d01ac401a9"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T18:23:53Z"
+      }
+    },
+    {
       "node_id": "R_kgDOP1PUAQ",
       "category": "ai-ml",
       "tags": [
@@ -10172,6 +10199,31 @@
       }
     },
     {
+      "node_id": "R_kgDOQ_aGvg",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "plugin",
+        "productivity"
+      ],
+      "summary": "Official Cursor plugins and the plugin specification. Each plugin is a standalone directory with its own manifest, bundling agent skills, rules, and MCP server definitions that connect the Cursor coding agent to developer tools, SaaS products, and productivity integrations.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "8447d807c64f80e90c39a68dbb12e0489dc43b86",
+        "repo_metadata_sha256": "25205338e5dc72213267dc4a19bc7fe5ceb92e973cdda41c161ad5802af503ce",
+        "fingerprint": "6faa77b8ac1200623fee41251a15ed72b9f13ff0dcbba893914788c801432195"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T18:23:53Z"
+      }
+    },
+    {
       "node_id": "R_kgDOQbOoPg",
       "category": "education-reference",
       "tags": [
@@ -11710,6 +11762,33 @@
       }
     },
     {
+      "node_id": "R_kgDOR2vLLA",
+      "category": "web-applications",
+      "tags": [
+        "cms",
+        "database",
+        "frontend",
+        "plugin",
+        "self-hosted",
+        "serverless"
+      ],
+      "summary": "A full-stack TypeScript CMS built on Astro, positioned as a modern successor to WordPress. It provides a visual admin panel, structured Portable Text content, passkey-first authentication with role-based access, and plugins that run in sandboxed Worker isolates, deployable on Cloudflare or any Node.js server with SQLite.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "a4cfec2ead7e845ef5fafa51adb4bb18ca62c966",
+        "repo_metadata_sha256": "bed59d5d19aebda744fb64b3a03f99d169a38f11a57b5eb4a0e23315d158812e",
+        "fingerprint": "b3dbcdb30f772965370893d0724745c4123a9f894b0b637de5ae3557f3fe9682"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T18:23:53Z"
+      }
+    },
+    {
       "node_id": "R_kgDOR2y1_A",
       "category": "ai-ml",
       "tags": [
@@ -11782,6 +11861,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-19T03:22:48Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOR460eg",
+      "category": "libraries-frameworks",
+      "tags": [
+        "backend",
+        "frontend",
+        "real-time",
+        "web-framework"
+      ],
+      "summary": "A modular, batteries-included Rust framework for building full-stack web apps. It renders markup on the server, adds client reactivity without a separate build step through dual Rust and JavaScript expressions, and includes module-based routing, editable Tailwind UI components, asset bundling, sessions, and localization. Early-stage and experimental.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "2799dc5b44ce9bb9bf53d16a92af2ff4fc4810f3",
+        "repo_metadata_sha256": "b3d610bceed6644ce1b4642cbfb8a12ed67084073ab10e4adfecd26fbc6ce6fc",
+        "fingerprint": "1ac9fb793794bfa14134a40d8f097ea9cc7d8ba7cb9f78830db12d5afc9d9816"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T18:23:53Z"
       }
     },
     {
@@ -12905,6 +13009,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-10-11T13:24:02Z"
+      }
+    },
+    {
+      "node_id": "R_kgDORKZoDg",
+      "category": "developer-tools",
+      "tags": [
+        "backend",
+        "cli",
+        "database",
+        "self-hosted"
+      ],
+      "summary": "A Postgres-compatible database for heavy, multi-tenant workloads, written from the ground up in Zig rather than as a Postgres fork. It speaks the Postgres wire protocol, stores data with an LSM-tree over object storage, and uses Raft for replication, targeting OLTP workloads on a single node or a cluster.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "18b82d40ea5b453ff957b913fc17791c1e17b57c",
+        "repo_metadata_sha256": "7b7ac8e96efb43f485fc1333f71b9adf17678d7a081c0f7e28c3b5f214132e03",
+        "fingerprint": "ad05fe31e3648915f18f629aedcb712e4f26922963f2ef7637f57f86e89d7b3c"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T18:23:53Z"
       }
     },
     {
