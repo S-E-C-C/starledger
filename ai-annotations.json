@@ -22050,6 +22050,28 @@
       }
     },
     {
+      "node_id": "R_kgDOThuJPg",
+      "category": "education-reference",
+      "tags": [
+        "visualization"
+      ],
+      "summary": "An interactive historical atlas of China spanning from the Warring States period (403 BCE) to the present. It presents territorial changes across 18 historical periods with 200+ territory snapshots, ancient cities, strategic passes, chronological milestones, and classical poetry routes, built as a browser-based interactive map in JavaScript.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "a2fde7a752d498f6f671a1c74e4237144be3b6b7",
+        "repo_metadata_sha256": "ba31e057a66cce380d21ce6733ab3eb678addc6fd6fe8950f1f3f1110f781978",
+        "fingerprint": "1adae4b4315a4ba007ff8b7b7e2981701a1529328734dbd3cd7529b547d3ea6b"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T21:24:20Z"
+      }
+    },
+    {
       "node_id": "R_kgDOTkluyw",
       "category": "ai-ml",
       "tags": [
@@ -22622,6 +22644,52 @@
       }
     },
     {
+      "node_id": "R_kgDOU0soUg",
+      "category": "developer-tools",
+      "tags": [
+        "automation",
+        "serverless"
+      ],
+      "summary": "An experimental browser engine that runs on Cloudflare Workers, parsing HTML, applying CSS, running page JavaScript, and rendering screenshots without Chrome or a browser container. It speaks the Chrome DevTools Protocol, so it can be driven by CDP clients such as Puppeteer.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "e61e316220d3a71782abd2dc0fb998d403b51d03",
+        "repo_metadata_sha256": "9a0b8b38ccfbb479badc3f137d2e5531ebeacbdd07d152fee941b789c08b7152",
+        "fingerprint": "ac7b592bea40f4a354ab335ddf95193f5ce64a6d0eef607ff2b30478ae91a7ac"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T21:24:20Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOU1UDDw",
+      "category": "media-creative",
+      "tags": [
+        "desktop-app",
+        "gui"
+      ],
+      "summary": "An open-source, native image editor written entirely in Rust as a clean-room reimplementation of a professional photo-editing application. It supports layers, masks, adjustment layers, layer styles, type, vectors, brushes, and reading and writing PSD files, with a GPU compositor built on wgpu.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "47d9e13f7d03513076e6e8f5a18aa7c4ab21fe19",
+        "repo_metadata_sha256": "8eb9b484c864eb71b518340c3a6857ee33362750c0f2b210d9dce4d416098126",
+        "fingerprint": "9a6cfd2dc53bc9e052ee391322312bec34ab59baaa00b80619fa56ba49993c12"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T21:24:20Z"
+      }
+    },
+    {
       "node_id": "R_kgDOU60rXw",
       "category": "productivity-automation",
       "tags": [
@@ -23155,6 +23223,30 @@
       }
     },
     {
+      "node_id": "R_kgDOUXSO7w",
+      "category": "developer-tools",
+      "tags": [
+        "cli",
+        "sdk",
+        "testing"
+      ],
+      "summary": "A local emulator of the AWS APIs for testing software without calling AWS, on a developer machine, a development server, or in continuous integration, with no AWS account required. It serves an AWS API endpoint that the AWS CLI or an SDK can target, and also offers an in-process embedded mode for tests.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "a9da2b52b83990d15bc4ecd64f9bf9598f9e2d0a",
+        "repo_metadata_sha256": "7ba12eaa76f4c80480d36bd3c5126f0b7463f83eadb05179baa29017f36ad51d",
+        "fingerprint": "5d52153437eb3424da26541d166b0fc0f11273fb1dfbec98df72f0015a7c1bbb"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T21:24:20Z"
+      }
+    },
+    {
       "node_id": "R_kgDOUX_v6g",
       "category": "developer-tools",
       "tags": [
@@ -23205,6 +23297,30 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-09-29T12:32:25Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOU_9jPg",
+      "category": "media-creative",
+      "tags": [
+        "ai-agents",
+        "desktop-app",
+        "gui"
+      ],
+      "summary": "An open-source parametric 3D CAD application built in pure Rust. Users sketch, constrain, and build solids with a parametric feature timeline, so changing a dimension rebuilds the model. It runs on the desktop and in the browser via WebAssembly, and exposes a built-in MCP server for AI agents to model through.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "3a1a85e085e66b67a4bb9d29faf068a7bd094c8a",
+        "repo_metadata_sha256": "657a97c7c4be851494a20b667322ef008a22028b1a5abc47941fcb8038e69f27",
+        "fingerprint": "af081ce8c4665f9dbecb94375a56e17f9c3b0ce25741b780a970270a6c96d1e4"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T21:24:20Z"
       }
     },
     {
