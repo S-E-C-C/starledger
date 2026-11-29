@@ -24009,6 +24009,100 @@
       }
     },
     {
+      "node_id": "R_kgDOVQNsMQ",
+      "category": "developer-tools",
+      "tags": [
+        "build-tool",
+        "cli"
+      ],
+      "summary": "Blaze is a drop-in replacement for the cargo command that rebuilds Rust projects incrementally in milliseconds, recompiling only the functions changed since the last build. It ships its own Rust toolchain and linker, runs build, check, run, test and clean, and currently targets macOS on Apple silicon and Linux.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "8ccf9f64f4a6b1e081984b009991704db580d025",
+        "repo_metadata_sha256": "b9d80fe0983a77f3575b5ebf17cfe924dab23f6a93647ab01f27808b4f24c2f7",
+        "fingerprint": "75f70ab4b1493fd1f9be29dcc4574a7b81883c09435ae0b4a327cf0eee599620"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T23:24:19Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVQrvmA",
+      "category": "mobile",
+      "tags": [
+        "desktop-app",
+        "gui"
+      ],
+      "summary": "Aerial is an open-source, tvOS-style launcher for Android TVs, boxes and projectors from China-market brands such as Xiaomi, TCL, Skyworth and Hisense. It replaces the stock home screen with an ad-free desktop of apps, folders, wallpapers and aerial screensavers, installs over ADB without root, and can take over the home button and launch at boot.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "166a121e679cbeeb2f9725bf395f1c66ffb55b12",
+        "repo_metadata_sha256": "e4635868d5cc23b313537c574e785dfdfefd61b45c5c4a7f37e43d1205839261",
+        "fingerprint": "66937c3048ccaacafda6af32de077c927d9bbd47ed0a58fb4e95a84fdec429b1"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T23:24:19Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVSSQ6A",
+      "category": "libraries-frameworks",
+      "tags": [
+        "frontend",
+        "gui",
+        "library"
+      ],
+      "summary": "NSGo is a cross-platform native UI engine with a Go backend: application logic, a reactive signal graph and flexbox or grid layout run in Go while each platform renders with its own native views. It targets macOS, iOS, tvOS, watchOS, Android, Windows, Linux, the web and several mini-program platforms, and provides a CLI for creating, hot-reloading and packaging apps.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "15b08b2b87f536e6e2d62f99f5c46dd9d204cf55",
+        "repo_metadata_sha256": "d5a72fca3900e3961b895907cbc7e921bbf293b81d380bc0d97252f3699a7c34",
+        "fingerprint": "e0c678a3899d17eb6ff2deacaeb188333175fdcec876c76e6934f8efbd57171d"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T23:24:19Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVTFxXw",
+      "category": "libraries-frameworks",
+      "tags": [
+        "frontend",
+        "gui",
+        "library"
+      ],
+      "summary": "Rune is a native, GPU-rendered UI framework for Rust targeting macOS, Windows, Linux, iOS and the web, with its own renderer, text, layout and spring animations. Any app can run headless to render PNGs, dump the element tree and be driven by scripted input, and it ships a CLI for scaffolding projects and running a hot-reload dev loop.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "ddcb46ac43e4edffaa1f726cf3f15e9878c6f834",
+        "repo_metadata_sha256": "fe04429cc2b88d9865f1fea1f6fe17ac64c82e01546fdb9e1e9cd25fe4325c1c",
+        "fingerprint": "7aae57ca8d59ca543b26279f5484ed9900b7b2463c77fc2d84bc0e7b84904196"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T23:24:19Z"
+      }
+    },
+    {
       "node_id": "R_kgDOVViYuw",
       "category": "web-applications",
       "tags": [
@@ -24031,6 +24125,29 @@
         "model_label": "informational-only",
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-19T15:24:47Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVW-ZhA",
+      "category": "developer-tools",
+      "tags": [
+        "linter",
+        "testing"
+      ],
+      "summary": "ub-mode is an agent skill that enforces disciplined software-engineering principles when writing or changing code, following a make-it-work then make-it-right workflow built on TDD, root-cause fixes and refactoring. It pairs those rules with deterministic quality-gate tools for complexity and CRAP score, duplication detection and mutation testing.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "c54164fb5a21a0f917e081fd54c959d4d235ea01",
+        "repo_metadata_sha256": "cadbe3eaa4eb86a035619eaba65cf698f2d51dda883bab10fcea275113b304a9",
+        "fingerprint": "38cad182f1a7994f19aec06077d1b709323599c2ef71d99c4e8f1e4d9e5c9265"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-29T23:24:19Z"
       }
     },
     {
