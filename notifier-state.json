@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "14bdaeec9d0ec3f7eddd4548cf012de9992b281e"
+    "last_commit_sha": "b58771ded547bac9685b5fb0d5be286e9de79156"
   },
   "pending": [],
   "deliveries": [
@@ -802,6 +802,12 @@
       "notification_key": "awesome_stars:kido-sh/kido:R_kgDOV4RmHg",
       "status": "sent",
       "completed_at": "2026-11-29T10:32:08.398Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:pithings/unkernel:R_kgDOVsb0Wg",
+      "status": "sent",
+      "completed_at": "2026-11-30T11:44:45.859Z",
       "detail": null
     }
   ]
