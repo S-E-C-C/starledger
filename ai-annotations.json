@@ -24297,6 +24297,127 @@
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-30T00:24:24Z"
       }
+    },
+    {
+      "node_id": "R_kgDOVfyi8w",
+      "category": "ai-ml",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "llm",
+        "self-hosted"
+      ],
+      "summary": "Runs a private team of Claude Code and Codex AI agents on your own machines and free Cloudflare account to carry out daily work in parallel. It learns from how you decide, starts cautious and takes over more over time, asking only when needed. Self-hosted, sending only anonymous usage statistics externally.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "8398db1e2a54031753e08539af3d8ddd636315a0",
+        "repo_metadata_sha256": "28e21180b86b960475abf46431c25844891b88abc3f552e8e7975f920171896b",
+        "fingerprint": "466d2d1aff359b0275df691bcdeca8ddd23b7b68d799eeea74437ee0aba2c32b"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T01:24:29Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVgVHyQ",
+      "category": "devops-infrastructure",
+      "tags": [
+        "cli",
+        "containers"
+      ],
+      "summary": "A small, fast container runtime written in Rust as a lighter alternative to Docker Desktop for macOS, Windows and Linux. It runs Docker images and works with the existing docker CLI, Compose and buildx, sets up its own Docker context on first launch, and updates itself after verifying each release signature.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "f1111caa9fb19d3b3b0f0e09bed41bb0ed9bf0ab",
+        "repo_metadata_sha256": "58d9b3fc174cfd0f78d9a7870903c4c81a63b153759d0867de1764e43c32319f",
+        "fingerprint": "17214738782d32266dce58ccccd8b484b492f3fcd786fc7c18cf8a3c8f0189ae"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T01:24:29Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVjQW5g",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "desktop-app",
+        "gui",
+        "llm"
+      ],
+      "summary": "A native desktop GUI for the pi coding agent, built in Rust with GPUI, the framework behind Zed, instead of Electron or a webview. It drives an existing pi install over RPC with the same models, extensions, skills and sessions used in the terminal, and runs on macOS and Linux.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "0b27440fb7b29c4fbe012d9f77bda4009d2eea92",
+        "repo_metadata_sha256": "e3bb80da55734b10e3c5b39627398dc07ce122238acf1d52b0c5137fabd03c4f",
+        "fingerprint": "5fe5848dd0111446387f671525b19021313275489864224d7c81db703f2a5b2d"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T01:24:29Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVpLZEQ",
+      "category": "data-analytics",
+      "tags": [
+        "api",
+        "dashboard",
+        "self-hosted",
+        "visualization"
+      ],
+      "summary": "Simple, privacy-friendly web analytics for personal use, shipped as a single Go binary backed by one DuckDB file with no cookies or stored IPs. It tracks pageviews, outbound clicks and custom events, accepts Plausible’s event format, and provides a dashboard, shareable public stats and an API.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "eba67cb75ca657bec21d45c5f834babeba68b192",
+        "repo_metadata_sha256": "612f6171790cd01225cf3ecc841dd21844391b391426751048b82a1eb8c0a211",
+        "fingerprint": "bdde91cf5a94c4dfc3dcbc0600edbaffd17c2e73ce6b3bd4185bba1fb3410872"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T01:24:29Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVrBE8w",
+      "category": "developer-tools",
+      "tags": [
+        "build-tool",
+        "cli"
+      ],
+      "summary": "An experimental, AI-generated live compiler and JIT runtime for Rust, written in Rust, that runs a Cargo package straight from source with no rustc, LLVM or linker. It compiles each function on first call, optimises hot ones while the program runs, and patches code edits into the running process for fast development iteration.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "9d2e209a26b29e75decf597866b5228e1dae9ce8",
+        "repo_metadata_sha256": "fe6f8a36983154a9f3871025cdf18002de67b8b53a1f8fc73a24d01a49680ab6",
+        "fingerprint": "18a295cbb1996629f40d53e61ff24ec20755306f679a7dc99e22552dce809bfb"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T01:24:29Z"
+      }
     }
   ]
 }
