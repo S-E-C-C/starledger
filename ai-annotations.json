@@ -24151,6 +24151,31 @@
       }
     },
     {
+      "node_id": "R_kgDOVYQpxw",
+      "category": "libraries-frameworks",
+      "tags": [
+        "ai-agents",
+        "frontend",
+        "library",
+        "sdk"
+      ],
+      "summary": "A headless library of UI behaviors — keyboard navigation, focus, selection, dismissal, popups, and drag and drop with the ARIA they need — exposed through a core package with adapters for React, Vue, Svelte, Solid, and Web Components, aimed at agents building user interfaces.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "53fc2804ad0414606f605252faacc05cd3c95563",
+        "repo_metadata_sha256": "fbf337f931b5113f7f0557736d652082871b16419f827516487123abff32d810",
+        "fingerprint": "139e8735433bbd36ed248d581cfd2fd329b1ba29b2b21526ea8bac795b300955"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T00:24:24Z"
+      }
+    },
+    {
       "node_id": "R_kgDOVb5hFQ",
       "category": "mobile",
       "tags": [
@@ -24173,6 +24198,104 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-10-31T11:23:05Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVcFqUA",
+      "category": "libraries-frameworks",
+      "tags": [
+        "build-tool",
+        "cli",
+        "desktop-app",
+        "frontend"
+      ],
+      "summary": "Asuka is an experimental, statically typed declarative language and toolchain for building apps that render each platform’s own native widgets — UIKit, Android Views, AppKit, Win32, GTK, or the DOM — from a small core written in C, with a dev command that hot-reloads on save and a build command that packages for every platform.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "631ead199eacb3c4708e1679a3137c941921158d",
+        "repo_metadata_sha256": "e0e54a797425ae69ad610d77a9b2e81ac630feac1d64f114f6797b35619bb6cc",
+        "fingerprint": "af694628bc9995994902e4283b095187f461fddbdda5a0488eb63e15bef8ed50"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T00:24:24Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVd9sjw",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "bot"
+      ],
+      "summary": "A research prototype of a proactive coding agent for a single GitHub repository, packaged as a bundle for DeepSeek Harness. It listens to GitHub and optionally Feishu, opens a work item when an authorized person asks, works in its own agent session, and replies in the original conversation, often with a pull request.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "39e1c4af122f11dd72ac0d2b34b79d6f8ae259ea",
+        "repo_metadata_sha256": "8b9bab5c0ddeb86cb0526cac4223c60ca6248dbfd9f191419c205d7721a98eee",
+        "fingerprint": "ba6ff8a8aee454513c3218653ebc99deabedd418c7bc1e56c6911165aaefee0e"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T00:24:24Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVeM_1A",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "code-generation"
+      ],
+      "summary": "Craft Anything is an open-source, clean-room engine written in pure Rust that studies how any website, app, or game works and then has an AI coding agent build your own version. You point it at a target and describe what you want; it inspects the original with real tools, builds a new project, and checks the result against the original to refine it.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "d23ee190f9b87fab6d510eb90736e4b949d50d1d",
+        "repo_metadata_sha256": "8f75aac2621d40bcc6c3a183c9a6cd9bd73e8db435ce26d70a4488bfe4202c8f",
+        "fingerprint": "f7c6409cf7af7bae6db5408d945b761aa60c75446234a084869e84b71fde6ca3"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T00:24:24Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVfGaKA",
+      "category": "productivity-automation",
+      "tags": [
+        "desktop-app",
+        "editor",
+        "markdown",
+        "productivity"
+      ],
+      "summary": "Quiet is a fast, local-first native notes app and rich-text editor for macOS, Windows, and Linux, built with Rust and GPUI. Your notes are plain files on disk — Markdown or rich XML in real folders — with Markdown that formats itself and a whiteboard inside your notes. It is free and open source.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "06149ffbd0d3287216c4a5f60b2afdf0a8e3a116",
+        "repo_metadata_sha256": "e20e202f0855518c0b9a7134d75299ede6699c288a50b18a211317f56364fc92",
+        "fingerprint": "40a18028492c8a702216c4acc7662c662c2731ea911795589c78a84a07b827a6"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T00:24:24Z"
       }
     }
   ]
