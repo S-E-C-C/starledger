@@ -17999,6 +17999,33 @@
       }
     },
     {
+      "node_id": "R_kgDOSIvpyg",
+      "category": "ai-ml",
+      "tags": [
+        "ai-agents",
+        "api",
+        "authentication",
+        "networking",
+        "proxy",
+        "self-hosted"
+      ],
+      "summary": "Agent Mesh is a private overlay network for AI agents. A node runs beside each agent to publish its tools and models, discover and call services other nodes expose, and prove identity through OpenID Connect enrollment. It presents the mesh to the agent as a local MCP server and OpenAI-compatible API, and nothing is reachable until mesh policy grants it by service name.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "d367c95a9f153db69af9994f97c7f2426842ae35",
+        "repo_metadata_sha256": "aef4b7bad456e34332fb4a8a8606b9a768b51b5f9523ac549527333c118fc45e",
+        "fingerprint": "98ab782463469f84a58b44e61fe187dc8771b5109aded2b41a5982c65e861343"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T18:26:58Z"
+      }
+    },
+    {
       "node_id": "R_kgDOSJHpkw",
       "category": "ai-ml",
       "tags": [
@@ -23749,6 +23776,49 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-10-11T15:23:23Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOV1ZrdQ",
+      "category": "developer-tools",
+      "tags": [],
+      "summary": "xnulinux runs macOS userspace on an unmodified arm64 Linux kernel by building Apple's open-source XNU kernel from source and loading it as a Linux kernel module (xnu.ko), with no hypervisor. A separate GPL interface module lends XNU the CPUs, memory, files, network and GPU, so macOS and Linux processes run natively on the same CPUs.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "a56b6c9f94f7a10f7e016e473a470d71d473bda1",
+        "repo_metadata_sha256": "6ae84f7fbed02538d63fbedb7d2ac26ed6ebe585a20e275637ea3ba257a28869",
+        "fingerprint": "47219792be2721529e3185ec51feba9d5b3920289b4653bccd3e897b374ed0c2"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T18:26:58Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOV4RmHg",
+      "category": "developer-tools",
+      "tags": [
+        "cli",
+        "containers"
+      ],
+      "summary": "kido runs macOS command-line tools inside small Darwin micro-VMs on Apple Silicon Macs and ARM64 Linux hosts, each booting a real XNU kernel in about a second. It offers a container-style CLI to run, build, exec into, and push images to any OCI registry, using Apple’s Virtualization.framework on macOS or a built-in KVM VMM on Linux.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "9e394675a25bc40c1708989f602166cc5dee40fc",
+        "repo_metadata_sha256": "861df2cbea2a2fee44d6a8f9125f6a69878d8a59bbaf850e83f8c48f7139bb9e",
+        "fingerprint": "95e7706aeef32d615fb436ad45c776c8f8be96db2de03f9fa60dcc142a885d60"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-11-30T18:26:58Z"
       }
     },
     {
