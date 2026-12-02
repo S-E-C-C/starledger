@@ -3380,30 +3380,6 @@
       }
     },
     {
-      "node_id": "R_kgDOKCevwg",
-      "category": "data-analytics",
-      "tags": [
-        "api",
-        "library",
-        "scraping"
-      ],
-      "summary": "A Python library for querying TradingView's screener data across stocks, crypto, forex, bonds, futures, and coins. It offers a fluent select/where API over 13,000+ fields, field discovery, presets, streaming updates, and returns results as pandas DataFrames.",
-      "source": {
-        "kind": "readme",
-        "readme_path": "README.md",
-        "readme_oid": "2512b916265abea838b6e89e23aefd42872eb666",
-        "repo_metadata_sha256": "2d5cb2add7cf03bc2ed64bca824e199deb75611ba1dfb6d37413bc3dad6a1b95",
-        "fingerprint": "83bb6f1d0eb3a54997f91e3a98692e81c95c69fa1678ab182156b6f64a19c3cd"
-      },
-      "generation": {
-        "executor_kind": "claude-routine",
-        "execution_profile_version": "agent-v1",
-        "model_label": "informational-only",
-        "prompt_version": "classify-v1",
-        "generated_at": "2026-08-11T06:33:31Z"
-      }
-    },
-    {
       "node_id": "R_kgDOKCmt-A",
       "category": "media-creative",
       "tags": [
