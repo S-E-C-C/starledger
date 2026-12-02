@@ -13,24 +13,6 @@
   "pending": [],
   "deliveries": [
     {
-      "notification_key": "awesome_stars:anthropics/sandbox-runtime:R_kgDOQFjJqA",
-      "status": "sent",
-      "completed_at": "2026-09-03T05:52:06.986Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:longbridge/gpui-kit:R_kgDOMI8ZRg",
-      "status": "sent",
-      "completed_at": "2026-09-03T05:52:06.986Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:zvec-ai/zvec-grep:R_kgDOTT80Mw",
-      "status": "sent",
-      "completed_at": "2026-09-03T05:52:06.986Z",
-      "detail": null
-    },
-    {
       "notification_key": "awesome_stars:facebook/stylex:R_kgDOIlDXFw",
       "status": "sent",
       "completed_at": "2026-09-04T05:59:34.848Z",
