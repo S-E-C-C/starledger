@@ -20467,31 +20467,6 @@
       }
     },
     {
-      "node_id": "R_kgDOTQXVFQ",
-      "category": "developer-tools",
-      "tags": [
-        "ai-agents",
-        "cli",
-        "monitoring",
-        "notifications"
-      ],
-      "summary": "Claude Mate is a DIY desk device (Arduino Nano over USB or a cordless ESP32-S3 with a colour screen and LED) that monitors many AI coding-agent sessions and signals which one needs attention, letting you jump to it with a button. It is fed by Claude Code hooks or a PTY wrapper as an ambient triage display.",
-      "source": {
-        "kind": "readme",
-        "readme_path": "README.md",
-        "readme_oid": "e28de64f8d49972e2df7f830427d66f502ed49f0",
-        "repo_metadata_sha256": "3432979996363ed88513144a4913083b2b6b62de049af38a2c491af6f2d0758b",
-        "fingerprint": "b3801035eb3704e817ec04d88ed98b18eded1788fcbf7c05f1c5366adadf82b2"
-      },
-      "generation": {
-        "executor_kind": "claude-routine",
-        "execution_profile_version": "agent-v1",
-        "model_label": null,
-        "prompt_version": "classify-v1",
-        "generated_at": "2026-08-01T08:24:14Z"
-      }
-    },
-    {
       "node_id": "R_kgDOTQahuQ",
       "category": "devops-infrastructure",
       "tags": [
