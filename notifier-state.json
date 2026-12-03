@@ -8,22 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "b58771ded547bac9685b5fb0d5be286e9de79156"
+    "last_commit_sha": "10e7ffc44d0df831163d64afc4deb69395405659"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:facebook/stylex:R_kgDOIlDXFw",
-      "status": "sent",
-      "completed_at": "2026-09-04T05:59:34.848Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:omacom/try-omarchy:R_kgDOUB-pxA",
-      "status": "sent",
-      "completed_at": "2026-09-04T05:59:34.848Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:humanlayer/skills:R_kgDORqAo7A",
       "status": "sent",
@@ -790,6 +778,30 @@
       "notification_key": "awesome_stars:pithings/unkernel:R_kgDOVsb0Wg",
       "status": "sent",
       "completed_at": "2026-11-30T11:44:45.859Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:baidu/unlimited-svg:R_kgDOV7A9Fg",
+      "status": "sent",
+      "completed_at": "2026-12-03T19:34:29.462Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:datadog/pg-proxy:R_kgDOVRZpJw",
+      "status": "sent",
+      "completed_at": "2026-12-03T19:34:29.462Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:decover-tech/kosha:R_kgDOTdghvA",
+      "status": "sent",
+      "completed_at": "2026-12-03T19:34:29.462Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:nekohasekai/open-screen-sharing:R_kgDOU_q3Nw",
+      "status": "sent",
+      "completed_at": "2026-12-03T19:34:29.462Z",
       "detail": null
     }
   ]
