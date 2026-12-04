@@ -16873,33 +16873,6 @@
       }
     },
     {
-      "node_id": "R_kgDORz9IfA",
-      "category": "developer-tools",
-      "tags": [
-        "ai-agents",
-        "api",
-        "automation",
-        "cli",
-        "desktop-app",
-        "real-time"
-      ],
-      "summary": "An MCP server and companion CLI that connects Claude Code to a locally running TradingView Desktop app through Chrome DevTools Protocol. It exposes 78 tools for chart navigation, reading indicator data, Pine Script development, drawing, price alerts, replay practice, and streaming, with all data processed locally.",
-      "source": {
-        "kind": "readme",
-        "readme_path": "README.md",
-        "readme_oid": "1c9155d2201d9f03bc66a4f5ecc626256f05b644",
-        "repo_metadata_sha256": "01f0e1b768b657064ede28c3388eebb1ca2642db981eeea6898d97e6c26a78aa",
-        "fingerprint": "1ab616e0a89ae49d66347402ebbdea2e90277777ca8e35cb46d8316d348a97d3"
-      },
-      "generation": {
-        "executor_kind": "claude-routine",
-        "execution_profile_version": "agent-v1",
-        "model_label": null,
-        "prompt_version": "classify-v1",
-        "generated_at": "2026-07-21T04:22:49Z"
-      }
-    },
-    {
       "node_id": "R_kgDORz_BDQ",
       "category": "media-creative",
       "tags": [
