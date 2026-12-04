@@ -13,24 +13,6 @@
   "pending": [],
   "deliveries": [
     {
-      "notification_key": "awesome_stars:humanlayer/skills:R_kgDORqAo7A",
-      "status": "sent",
-      "completed_at": "2026-09-05T05:48:42.893Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:swifttui/swift-tui:R_kgDOSz24VQ",
-      "status": "sent",
-      "completed_at": "2026-09-05T05:48:42.893Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:swiftwasm/swift:MDEwOlJlcG9zaXRvcnkxODA2ODA2MTY=",
-      "status": "sent",
-      "completed_at": "2026-09-05T05:48:42.893Z",
-      "detail": null
-    },
-    {
       "notification_key": "awesome_stars:eugenioenko/ttt:R_kgDOQ63fjA",
       "status": "sent",
       "completed_at": "2026-09-06T09:28:46.829Z",
