@@ -8,16 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "10e7ffc44d0df831163d64afc4deb69395405659"
+    "last_commit_sha": "2dd79eab7b3cfe439767480a9262e3305fb49da3"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:eugenioenko/ttt:R_kgDOQ63fjA",
-      "status": "sent",
-      "completed_at": "2026-09-06T09:28:46.829Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:jarvis322/macos-sysdata:R_kgDOUPsbfA",
       "status": "sent",
@@ -784,6 +778,60 @@
       "notification_key": "awesome_stars:nekohasekai/open-screen-sharing:R_kgDOU_q3Nw",
       "status": "sent",
       "completed_at": "2026-12-03T19:34:29.462Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:burakgon/openscreens:R_kgDOVp-M8A",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:cloudflare/workerd:R_kgDOIANE6Q",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:drums-labs/drumsd:R_kgDOVbVabw",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:gke-labs/kubectl-ai:R_kgDONtA4cw",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:laravel/go:R_kgDOVoxA4g",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:laravel/rust:R_kgDOU8oNzQ",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:rivet-dev/rivet:R_kgDOJwPLtw",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:slatedb/slatedb:R_kgDOLl4BxQ",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:wrong-nebula/forma:R_kgDOWEgLcw",
+      "status": "sent",
+      "completed_at": "2026-12-05T10:50:20.498Z",
       "detail": null
     }
   ]
