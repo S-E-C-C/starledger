@@ -21900,6 +21900,33 @@
       }
     },
     {
+      "node_id": "R_kgDOTdghvA",
+      "category": "data-analytics",
+      "tags": [
+        "backend",
+        "database",
+        "rest-api",
+        "search",
+        "self-hosted",
+        "vector-database"
+      ],
+      "summary": "A search engine written in Rust that treats S3 object storage as the source of truth and local NVMe as a cache, so compute nodes are disposable. It offers BM25, k-nearest-neighbor, and hybrid search behind an Elasticsearch-shaped HTTP API, and ships as a self-hosted Docker image with Python, TypeScript, Go, and Rust clients.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "f59001eb9c82f6419404e81f08753bdbb4f2e4df",
+        "repo_metadata_sha256": "0eab748df9cd1535a7f59b1cde62ba904b19aec5035326ef3411a1eb31edccb5",
+        "fingerprint": "e9f74efbaee8141d1647efeb9d285bed89b688b29a41f507240deef326f5c5f6"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-05T15:24:48Z"
+      }
+    },
+    {
       "node_id": "R_kgDOTdj7sw",
       "category": "developer-tools",
       "tags": [
@@ -23300,6 +23327,30 @@
       }
     },
     {
+      "node_id": "R_kgDOU_q3Nw",
+      "category": "mobile",
+      "tags": [
+        "desktop-app",
+        "gui",
+        "networking"
+      ],
+      "summary": "A cross-platform remote desktop client for iOS, Android, and macOS that connects to remote machines over RDP and Apple VNC. It is distributed through the App Store, Google Play, Homebrew, and direct downloads, and is licensed under the GPLv3.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "078f354b5fe97aa293a99b0cc278090fc902979a",
+        "repo_metadata_sha256": "450bfefdf044b1f3815735c6d9e01643b445e1443381a2ca5e2223769235aae9",
+        "fingerprint": "289acb888a5513eca43fe8ad635ae63381db044c723174eb26bec5b65d529fa5"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-05T15:24:48Z"
+      }
+    },
+    {
       "node_id": "R_kgDOUd-wKA",
       "category": "media-creative",
       "tags": [
@@ -23773,6 +23824,29 @@
       }
     },
     {
+      "node_id": "R_kgDOV7A9Fg",
+      "category": "ai-ml",
+      "tags": [
+        "llm",
+        "machine-learning"
+      ],
+      "summary": "A multimodal model from Baidu that redraws any input image as a structured, editable SVG. Built on DeepSeek-OCR with a mixture-of-experts decoder that activates about 0.5B parameters per token, it compresses a 2048x2048 image into 1024 vision tokens and sustains generation well past 10,000 tokens, with Transformers and vLLM inference paths.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "774b31de7a602da8b8e908ce0509302de4828daa",
+        "repo_metadata_sha256": "c2091b61cfb2aca28166ee8f06a15b2de564b0e5b51ebd351139f81d7456efa0",
+        "fingerprint": "a3014697c5d7524f2f8c8f4d3fae892dde686948f87dc1de4f4a05de53bfc652"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-05T15:24:48Z"
+      }
+    },
+    {
       "node_id": "R_kgDOV9Du0g",
       "category": "mobile",
       "tags": [
@@ -24046,6 +24120,33 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-29T23:24:19Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVRZpJw",
+      "category": "devops-infrastructure",
+      "tags": [
+        "authentication",
+        "backend",
+        "database",
+        "library",
+        "observability",
+        "proxy"
+      ],
+      "summary": "A PostgreSQL proxy and transaction-level connection pooler written in Go, built and run in production by Datadog. Many client sessions share a smaller pool of backend connections, with named prepared statements, read routing to replicas, session limits, TLS and SCRAM-SHA-256 authentication, and OpenTelemetry observability. It runs as a binary or embeds as a Go library.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "3203a3570349628e2df4cedd3f2f479c473e0e72",
+        "repo_metadata_sha256": "96ca58c0a9b0596694c47f063746e93ca6ed9304e5f7a05e38a4dedbcc9f6ab9",
+        "fingerprint": "bfed08d514efda43dc0218d28485e6184a845517d2f7ca9b44204b084e59d033"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-05T15:24:48Z"
       }
     },
     {
@@ -24411,6 +24512,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-30T01:24:29Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVsb0Wg",
+      "category": "developer-tools",
+      "tags": [
+        "cli",
+        "library",
+        "sdk",
+        "terminal"
+      ],
+      "summary": "A real Linux kernel compiled to a single WebAssembly module with a real MMU, booting to a shell in under a second in the browser or Node. Unmodified aarch64 binaries run on an in-kernel CPU emulator with ext4, a TCP/IP stack, and devices, and a zero-dependency TypeScript SDK and CLI let you embed or script it.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "bb16b47469cf66b36b55126513d5fe7740a75830",
+        "repo_metadata_sha256": "833aadfb22b9ee66f488f7fa4328c6bd74cf5fe087d73db4bab5750b9683a0c5",
+        "fingerprint": "521b92ba71c18abc48ab4b401c84bda6f636d8a1a62dedaa7d545709c0507dd7"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-05T15:24:48Z"
       }
     },
     {
