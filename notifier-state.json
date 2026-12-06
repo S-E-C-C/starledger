@@ -8,34 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "2dd79eab7b3cfe439767480a9262e3305fb49da3"
+    "last_commit_sha": "f45b524f08478dbf24bda1039d970d20233885b9"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:jarvis322/macos-sysdata:R_kgDOUPsbfA",
-      "status": "sent",
-      "completed_at": "2026-09-07T10:24:44.181Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:nixfred/infomarchy:R_kgDOUASl4w",
-      "status": "sent",
-      "completed_at": "2026-09-07T10:24:44.181Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:remorses/gpuix:R_kgDOREJiEQ",
-      "status": "sent",
-      "completed_at": "2026-09-07T10:24:44.181Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:sonnylazuardi/superterminal:R_kgDOUJjnOw",
-      "status": "sent",
-      "completed_at": "2026-09-07T10:24:44.181Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:feigecode/navop:R_kgDOTUEWWA",
       "status": "sent",
@@ -832,6 +808,30 @@
       "notification_key": "awesome_stars:wrong-nebula/forma:R_kgDOWEgLcw",
       "status": "sent",
       "completed_at": "2026-12-05T10:50:20.498Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:onekb/openuu:R_kgDOV1OX2g",
+      "status": "sent",
+      "completed_at": "2026-12-06T10:29:38.277Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:osmates/osmates:R_kgDOVAzD-w",
+      "status": "sent",
+      "completed_at": "2026-12-06T10:29:38.277Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:rsi-labs/rust-elastic-build:R_kgDOWFff-Q",
+      "status": "sent",
+      "completed_at": "2026-12-06T10:29:38.277Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:turingsoftware/marionette:R_kgDOV9jn5Q",
+      "status": "sent",
+      "completed_at": "2026-12-06T10:29:38.277Z",
       "detail": null
     }
   ]
