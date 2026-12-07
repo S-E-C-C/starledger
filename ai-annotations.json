@@ -11457,33 +11457,6 @@
       }
     },
     {
-      "node_id": "R_kgDOR-gPKw",
-      "category": "media-creative",
-      "tags": [
-        "api",
-        "desktop-app",
-        "gui",
-        "machine-learning",
-        "real-time",
-        "self-hosted"
-      ],
-      "summary": "OmniVoice Studio is an open-source, fully local alternative to ElevenLabs for voice work. It runs zero-shot voice cloning, text-to-speech, video dubbing, dictation, and audiobook creation on your own machine across many languages, bundling multiple TTS and ASR engines behind a desktop app with a FastAPI backend.",
-      "source": {
-        "kind": "readme",
-        "readme_path": "README.md",
-        "readme_oid": "a70e2ae55d217188ee5145dfb7af89ccf872de0b",
-        "repo_metadata_sha256": "e75f7cf817ff3b51a4c02f22a41da82c60511e54f6f5bb2cde694250b5095dff",
-        "fingerprint": "e9316880ba64b1564af2a1a7dc9b820cc4e7144be4dfdfb9d537cad714c43862"
-      },
-      "generation": {
-        "executor_kind": "claude-routine",
-        "execution_profile_version": "agent-v1",
-        "model_label": "informational-only",
-        "prompt_version": "classify-v1",
-        "generated_at": "2026-07-19T01:23:10Z"
-      }
-    },
-    {
       "node_id": "R_kgDOR-lJvg",
       "category": "communication-collaboration",
       "tags": [
