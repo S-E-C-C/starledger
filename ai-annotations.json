@@ -2584,6 +2584,32 @@
       }
     },
     {
+      "node_id": "R_kgDOIANE6Q",
+      "category": "developer-tools",
+      "tags": [
+        "cli",
+        "proxy",
+        "real-time",
+        "self-hosted",
+        "serverless"
+      ],
+      "summary": "workerd is the open-source JavaScript and WebAssembly runtime behind Cloudflare Workers. It lets you self-host Workers and Durable Objects, develop Workers locally where it powers Wrangler, or run a programmable HTTP proxy, with optional experimental clustering over an object-store bucket.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "056cb0e54605ba56705aa98ae1dcad299ef768e4",
+        "repo_metadata_sha256": "84eda1941357a53db5537a49a5af0daecbb6dcc0b2c9fb5036574f80ed9954a8",
+        "fingerprint": "2f49ac291067d85bee7638502f40c4df23cfb8448986491130d7e412f65981d2"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T17:25:14Z"
+      }
+    },
+    {
       "node_id": "R_kgDOIFKaXA",
       "category": "developer-tools",
       "tags": [
@@ -3251,6 +3277,33 @@
         "model_label": "informational-only",
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-16T02:22:58Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOJwPLtw",
+      "category": "devops-infrastructure",
+      "tags": [
+        "ai-agents",
+        "orchestration",
+        "real-time",
+        "sdk",
+        "self-hosted",
+        "serverless"
+      ],
+      "summary": "Rivet is an open-source orchestrator for actor-based and agentic workloads. Rivet Actors are long-lived processes with in-memory state, a SQLite database, WebSockets, and scheduling, backed by S3-compatible object storage. It can run locally, self-hosted, or managed, and ships typed SDKs for building actors and durable agents.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "e1e97e897d39ae67369ef598f5ad4c6c9e26ed30",
+        "repo_metadata_sha256": "781005a5184937c2930b20f400957ca7ad6d4f1a34742a81dfaf3335ba43d05d",
+        "fingerprint": "67eea4a46419c3edc5d0e7fc38696652a75cff6a10f34b565b3bd041c6837825"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T17:25:14Z"
       }
     },
     {
@@ -4513,6 +4566,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-16T10:22:26Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOLl4BxQ",
+      "category": "libraries-frameworks",
+      "tags": [
+        "backend",
+        "caching",
+        "database",
+        "library"
+      ],
+      "summary": "SlateDB is an embedded storage engine for Rust built as a log-structured merge-tree that writes data to object storage such as S3, GCS, or MinIO. It batches writes into sorted tables and uses block caches, bloom filters, and local disk caches to reduce object-storage latency and API costs, providing a durable, replicable key-value store.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "1dde202c16a1b16fd18c97c5936017678568df76",
+        "repo_metadata_sha256": "f74796d8af7a2dc399ecfd8a7f7d2cbbafb94931b5e6727265081f00b21fb23e",
+        "fingerprint": "9deae10541963f15e567687a42dfb307af24a086ba48aa1f4f32caf27d4eb191"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T17:25:14Z"
       }
     },
     {
@@ -6237,6 +6315,33 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-17T14:23:04Z"
+      }
+    },
+    {
+      "node_id": "R_kgDONtA4cw",
+      "category": "devops-infrastructure",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "cli",
+        "kubernetes",
+        "llm",
+        "terminal"
+      ],
+      "summary": "kubectl-ai is an AI-powered Kubernetes assistant that translates natural-language requests into kubectl operations. It runs as a CLI or kubectl plugin, supports interactive and non-interactive use, works with providers such as Gemini, OpenAI, and local models via Ollama, and can act as an MCP client or server to expose Kubernetes tools.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "5d0409aa00fc9daceb79cd52435e3b8ab513bec4",
+        "repo_metadata_sha256": "84fc1864d50dc8486acc72fd78b6c6e8dffb5978424a27bfe4178c3ee1649aab",
+        "fingerprint": "2dfac46a364c3a7dc27d0bb747298978adc62c2d965c7bd0e1a43758fea0c04c"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T17:25:14Z"
       }
     },
     {
@@ -11454,6 +11559,31 @@
         "model_label": "informational-only",
         "prompt_version": "classify-v1",
         "generated_at": "2026-07-19T01:23:10Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOR-gPKw",
+      "category": "media-creative",
+      "tags": [
+        "desktop-app",
+        "gui",
+        "machine-learning",
+        "self-hosted"
+      ],
+      "summary": "VoiceStudio is an open-source, fully local AI voice application and ElevenLabs alternative. It supports voice cloning, voice design, video dubbing, dictation, transcription, and audiobook creation in 646 languages, running on-device as a desktop app with downloadable local models.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "8169321d87ef6c477076296acdae5cd7708f367d",
+        "repo_metadata_sha256": "da5920f0e9bd895327c55ba2cd49b90815fabd8a5822c9dd0114edfa9fbe9227",
+        "fingerprint": "f466036f4f43ff68ed0845e81ad4816cd85109896de145aa3f6307f34536f34a"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T17:25:14Z"
       }
     },
     {
