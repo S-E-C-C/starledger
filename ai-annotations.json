@@ -24698,6 +24698,59 @@
       }
     },
     {
+      "node_id": "R_kgDOVoxA4g",
+      "category": "libraries-frameworks",
+      "tags": [
+        "backend",
+        "frontend",
+        "orm",
+        "real-time",
+        "web-framework",
+        "workflow"
+      ],
+      "summary": "Laravel for Go is a full-stack web framework for building ambitious applications. It provides a fast routing engine, expressive request validation, a database ORM with schema migrations, session and cache storage, background job queues, durable fault-tolerant workflows, real-time event broadcasting, and modern frontend integration via Inertia.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "611514316c68f679dbd56d9373752050aa85633d",
+        "repo_metadata_sha256": "a6127a3225a2a1108a7d5ab969e334aba18d079e228d9e2383b8c3cf31e656dd",
+        "fingerprint": "5d467bd56fa45f533d125d84360815f1c602391ad164d99286c2d32d0db0062c"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T19:25:58Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVp-M8A",
+      "category": "productivity-automation",
+      "tags": [
+        "desktop-app",
+        "encryption",
+        "gui",
+        "networking",
+        "real-time"
+      ],
+      "summary": "OpenScreens is a free, open-source remote desktop client for Mac, iPhone, and iPad. It controls Macs using Apple's high-performance screen sharing with sound, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC, with SSH tunnels, Tailscale, and an SFTP file browser built in for secure access from anywhere.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "5c3db29bc659f951103172bc2c894c31b83e266b",
+        "repo_metadata_sha256": "4898bac5a815c9b2791b4e3bb638b7acefa7313c45e724f675a2b04c2921326b",
+        "fingerprint": "757e24bb07878fddd42847d6baefc3ef0b39d91749b56bc96b1ab90da3f5737a"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T19:25:58Z"
+      }
+    },
+    {
       "node_id": "R_kgDOVpLZEQ",
       "category": "data-analytics",
       "tags": [
@@ -24795,6 +24848,58 @@
         "model_label": "informational-only",
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-30T02:23:01Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWEgLcw",
+      "category": "media-creative",
+      "tags": [
+        "ai-agents",
+        "cli",
+        "library",
+        "sdk"
+      ],
+      "summary": "Sculta is a compact, pure-Rust headless 3D polyhedral modeling engine built for AI agents. It offers a declarative pipe language, strict manifold CSG boolean operations, a zero-GPU studio renderer, and import and export for glTF, STEP, STL, OBJ, and 3MF, and ships as a CLI, a WebAssembly module, an embeddable library, and an MCP server.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "5f02f72ccb0407d20ade1bc140165fb61304cd7a",
+        "repo_metadata_sha256": "b96533f7d78b686fe70852b19980a2e166a68f502dfcc3e703a0b2e126207402",
+        "fingerprint": "73a4847ab8153e1bbc6c272747a2e9e67e3412384d856636bdd2d1402bb3f21f"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T19:25:58Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWFff-Q",
+      "category": "developer-tools",
+      "tags": [
+        "build-tool",
+        "caching",
+        "cli",
+        "monitoring",
+        "rest-api",
+        "self-hosted"
+      ],
+      "summary": "Rust Elastic Build is a shared, reference-aware build infrastructure for fleets of coding agents. A single server coordinates packages, build actions, binaries, and fine-grained caches so each unit compiles only once and many native, Docker, or remote clients reuse the result, with cost-aware garbage collection, a web dashboard, and Prometheus monitoring.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "78dc7a4087e585c6fb8b3eea1f7306b7f21fad57",
+        "repo_metadata_sha256": "7f2ed093e73746ed6a9cd82ec124241bbccb65412200bba7d74d15378926f694",
+        "fingerprint": "00b4a028e9c488e9e524ba240fdcfdb1b418482c7ecccd94e6683b9cb2b45a91"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T19:25:58Z"
       }
     }
   ]
