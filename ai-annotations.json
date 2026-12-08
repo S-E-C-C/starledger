@@ -22821,6 +22821,33 @@
       }
     },
     {
+      "node_id": "R_kgDOU8oNzQ",
+      "category": "libraries-frameworks",
+      "tags": [
+        "backend",
+        "frontend",
+        "orm",
+        "real-time",
+        "web-framework",
+        "workflow"
+      ],
+      "summary": "A full-stack web framework for Rust that provides a routing engine, request validation, React or Vue frontends via Inertia, a database ORM with schema migrations, session and cache storage, background job queues, concurrent task management, durable workflows, and real-time event broadcasting.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "dccb7b777c722aebe3c9858a6fb1472705109500",
+        "repo_metadata_sha256": "f0b219553f628b3db94ed1d5441984baa9c758a185deb061be79456e9a7e8567",
+        "fingerprint": "c1bef374908d4a34869ace48466198dee0511b85411c2b37ad6878f62f3b8772"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T18:25:58Z"
+      }
+    },
+    {
       "node_id": "R_kgDOU9pY7g",
       "category": "developer-tools",
       "tags": [
@@ -23857,6 +23884,32 @@
       }
     },
     {
+      "node_id": "R_kgDOV1OX2g",
+      "category": "productivity-automation",
+      "tags": [
+        "desktop-app",
+        "encryption",
+        "networking",
+        "real-time",
+        "self-hosted"
+      ],
+      "summary": "A free, open-source remote desktop tool for macOS, Windows, Android, iOS and the browser that can stream a single remote app as a real local window or the full desktop, with WebRTC peer-to-peer connections, clipboard and file sync, hardware video, and optional self-hosted signaling and relay servers.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "2f5059d4ef05b4389618e913185203bdac52ae12",
+        "repo_metadata_sha256": "bc82dd3315d9f4253eb08d46e8b72c0d48eb8eb1da54b357b1cda661ea937c1c",
+        "fingerprint": "98ce66123447e15314273a1ba8129beb91f604f27fcf0397615bd18fd3afcbbc"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T18:25:58Z"
+      }
+    },
+    {
       "node_id": "R_kgDOV1ZrdQ",
       "category": "developer-tools",
       "tags": [],
@@ -23973,6 +24026,54 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-26T16:23:40Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOV9jn5Q",
+      "category": "productivity-automation",
+      "tags": [
+        "encryption",
+        "networking",
+        "real-time"
+      ],
+      "summary": "An iPhone and iPad remote desktop app that connects to a Mac's built-in Screen Sharing using Apple's own protocol with high-performance HEVC video, and to any VNC server as a fallback. It can tunnel sessions over SSH, browse files over SFTP, and share the clipboard and files.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "9aef4741399f30f7ef5d98c6376f08ab25ae57d0",
+        "repo_metadata_sha256": "14d3d1eaa28082cf4ca616ef7e17c988f7f2baa0d09d842e136176e257940731",
+        "fingerprint": "e999d26831259609b0351345dceb0007ad4511888350ecbfaa2e46722865ed60"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T18:25:58Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVAzD-w",
+      "category": "devops-infrastructure",
+      "tags": [
+        "ai-agents",
+        "cli",
+        "desktop-app"
+      ],
+      "summary": "A Mac app written in Swift on Apple's Hypervisor and Virtualization frameworks for running Windows, Linux and macOS virtual machines on Apple silicon. It supports snapshots, a guest agent for running programs and copying files, and giving an AI agent a desktop to work in over MCP.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "2c636bb8f40c6dd8bf350969f5e5352a81277bdd",
+        "repo_metadata_sha256": "7031aadf4ddd0a0bbae4dce4bd389bc1193c2f2d9f406e3830ebf533c7f1dbe1",
+        "fingerprint": "de904dfc844986bc01232f7846f63893947051ae893d8fc1479e6b0a859fb5b3"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T18:25:58Z"
       }
     },
     {
@@ -24396,6 +24497,33 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-10-31T11:23:05Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVbVabw",
+      "category": "ai-ml",
+      "tags": [
+        "ai-agents",
+        "machine-learning",
+        "orchestration",
+        "rest-api",
+        "sdk",
+        "self-hosted"
+      ],
+      "summary": "The host daemon of the Drums shared runtime: it runs many isolated Linux desktops on one server, restored from CRIU checkpoints and forked or reset in seconds rather than booting a VM each time, and serves an HTTP API to a Python SDK with per-episode gates and reward audits for computer-use reinforcement learning.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "59725c6f2d7e5db3625cf2cfd2d09bbcede15a10",
+        "repo_metadata_sha256": "bf4d55eaeb18210c0587e13659d4ba465650efb313d93e56c9c8bf9779f68071",
+        "fingerprint": "d6695875c5b74622c545e7879fc5759495adfdda204830a7544769fe923db586"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-08T18:25:58Z"
       }
     },
     {
