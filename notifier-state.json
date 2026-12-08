@@ -8,22 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "f45b524f08478dbf24bda1039d970d20233885b9"
+    "last_commit_sha": "0cc17c962f497cdf038eb187c2f9358bbbf21a13"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:feigecode/navop:R_kgDOTUEWWA",
-      "status": "sent",
-      "completed_at": "2026-09-09T06:01:56.587Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:fif7y/pelmet:R_kgDOT-pl4g",
-      "status": "sent",
-      "completed_at": "2026-09-09T06:01:56.587Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:anthropics/claude-plugins-community:R_kgDORr03Lg",
       "status": "sent",
@@ -832,6 +820,42 @@
       "notification_key": "awesome_stars:turingsoftware/marionette:R_kgDOV9jn5Q",
       "status": "sent",
       "completed_at": "2026-12-06T10:29:38.277Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:caoxing9/nsh-shadcn:R_kgDOV809AQ",
+      "status": "sent",
+      "completed_at": "2026-12-08T13:21:14.080Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:crokily/pi-durable-bot:R_kgDOVaDe5w",
+      "status": "sent",
+      "completed_at": "2026-12-08T13:21:14.080Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:datadog-labs/ephyra:R_kgDOVMXA6Q",
+      "status": "sent",
+      "completed_at": "2026-12-08T13:21:14.080Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:openartifactsai/open-artifacts:R_kgDOVxJCjA",
+      "status": "sent",
+      "completed_at": "2026-12-08T13:21:14.080Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:vercel-labs/tui:R_kgDOWHbvzw",
+      "status": "sent",
+      "completed_at": "2026-12-08T13:21:14.080Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:wrong-nebula/sculta:R_kgDOWEgLcw",
+      "status": "sent",
+      "completed_at": "2026-12-08T13:21:14.080Z",
       "detail": null
     }
   ]
