@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "0cc17c962f497cdf038eb187c2f9358bbbf21a13"
+    "last_commit_sha": "8b7ba5cd27d8b2fe62f922fc00cc911af13479b2"
   },
   "pending": [],
   "deliveries": [
@@ -856,6 +856,12 @@
       "notification_key": "awesome_stars:wrong-nebula/sculta:R_kgDOWEgLcw",
       "status": "sent",
       "completed_at": "2026-12-08T13:21:14.080Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:werk-42/swift-markdown-engine:R_kgDOSOtMJg",
+      "status": "sent",
+      "completed_at": "2026-12-09T12:52:27.537Z",
       "detail": null
     }
   ]
