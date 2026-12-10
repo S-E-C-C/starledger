@@ -4886,6 +4886,30 @@
       }
     },
     {
+      "node_id": "R_kgDOMGEu0Q",
+      "category": "security-privacy",
+      "tags": [
+        "automation",
+        "cli",
+        "configuration"
+      ],
+      "summary": "A PowerShell script for Windows 11 that force-removes and disables built-in AI features such as Copilot and Recall by editing registry keys, removing Appx and CBS packages, and blocking reinstalls, aiming to improve privacy, security, and user experience. It offers interactive UI and command-line modes with optional backup and revert.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "9b97258482a653e111401aa18fce9ac2bea6dbeb",
+        "repo_metadata_sha256": "5ec742df715cbdd26dc81e3969525aec2873b1f00db6a8899d783a921c0cb8de",
+        "fingerprint": "4a8e074045fb3eafe7203ce8fd2ab429d94f39798d01cb17cf46abf471dad4b3"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-10T21:23:12Z"
+      }
+    },
+    {
       "node_id": "R_kgDOMGbPlg",
       "category": "developer-tools",
       "tags": [
@@ -24821,33 +24845,6 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-12-05T15:24:48Z"
-      }
-    },
-    {
-      "node_id": "R_kgDOVxJCjA",
-      "category": "developer-tools",
-      "tags": [
-        "ai-agents",
-        "cli",
-        "desktop-app",
-        "editor",
-        "plugin",
-        "self-hosted"
-      ],
-      "summary": "Open Artifact is a local-first, agent-agnostic toolkit that lets coding agents such as Claude Code, Codex, Cursor and Copilot generate editable artifacts (slides, designs, design systems, whiteboards, spreadsheets, dashboards, docs and motion) as plain local files, opened in browser editors where you can edit, comment and export, then send feedback back to the agent's session.",
-      "source": {
-        "kind": "readme",
-        "readme_path": "README.md",
-        "readme_oid": "024c0564504622daf7805dd22d570a0f18310e9d",
-        "repo_metadata_sha256": "a125c474c2ec2846d2d742cb95ffc39c2a6ab41a275b4f9276888cbbb8433041",
-        "fingerprint": "b9f151de06f5b593f755bb227947484c52c36e9a79aaa530a8ab1c9a85d9656e"
-      },
-      "generation": {
-        "executor_kind": "claude-routine",
-        "execution_profile_version": "agent-v1",
-        "model_label": "informational-only",
-        "prompt_version": "classify-v1",
-        "generated_at": "2026-11-30T02:23:01Z"
       }
     },
     {
