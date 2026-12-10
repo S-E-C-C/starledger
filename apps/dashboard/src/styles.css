@@ -890,24 +890,6 @@ input[type='radio'] {
   border-color: var(--border);
 }
 
-/* `← Portfolio` return link — neutral, compact, right-aligned in the view-tabs bar;
-   hover/focus promote it to the emerald accent. Does not grow the 3rem bar height. */
-.portfolio-link {
-  margin-left: auto;
-  align-self: center;
-  color: var(--muted);
-  font-size: 0.85rem;
-  text-decoration: none;
-  padding: 0.2rem 0.3rem;
-  white-space: nowrap;
-}
-
-.portfolio-link:hover,
-.portfolio-link:focus-visible {
-  color: var(--accent);
-  text-decoration: underline;
-}
-
 .view-tab-count {
   display: inline-flex;
   align-items: center;

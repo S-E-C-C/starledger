@@ -67,10 +67,6 @@ following ship with it and need no extra secrets:
 - **Context Builder** — export the current filtered-and-ordered set as a compact
   Markdown or JSON package to hand to an AI agent. It is deterministic and fully
   offline: no model is called and nothing leaves the page.
-- **`← Portfolio` return link** — optional and off by default. It renders only
-  when the build sets `VITE_PORTFOLIO_URL` (from a `PORTFOLIO_URL` Actions repo
-  variable) to a destination you choose; no URL ships in the template, and
-  leaving it unset is valid — the link simply does not appear.
 
 ## Trust model
 
