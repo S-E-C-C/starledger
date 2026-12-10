@@ -111,16 +111,11 @@ var(--focus); outline-offset: 2px }`. The 2px offset shows the surface behind
 - Every pairing above is recomputed from the token values and asserted in
   `features/identity/brand-tokens.test.ts` (proven able to fail).
 
-## `>_ StarLedger` identity & `← Portfolio` link
+## `>_ StarLedger` identity
 
 - The `>_` prompt glyph (`.brand-mark`, `--accent-muted`, mono, bordered box) +
   the `StarLedger` wordmark. Decorative mark (`aria-hidden`); the `<h1>` is the
   only accessible name. The favicon is the emerald `>_` on a dark tile.
-- `← Portfolio` → `https://portfolio.secc.dev/` is **opt-in** via the build-time
-  `VITE_PORTFOLIO_URL` variable (from the `PORTFOLIO_URL` Actions repo variable)
-  so no portfolio URL ships in shipped `apps/**` source and the link never renders on
-  template-derived forks. Neutral (muted), promoted
-  to emerald on hover/focus.
 
 ## starledger-template parity
 

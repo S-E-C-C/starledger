@@ -59,6 +59,13 @@ Adopt a conservative Portfolio-family alignment:
   URL ships in shipped `apps/**` source. (The URL does appear as a reference in
   these `docs/`, which the template copies like its other maintainer references.) The link is neutral (muted, promoted to emerald on hover/focus).
 
+  > **Superseded (2026-12-11):** the `← Portfolio` return link was removed from
+  > StarLedger. The product family now uses a **one-directional** link only
+  > (Portfolio → StarLedger); StarLedger carries no button back to Portfolio.
+  > The `portfolioUrl` prop, its `.portfolio-link` styles/tests, and the
+  > `VITE_PORTFOLIO_URL` build wiring in `pages.yml` have been deleted. The rest
+  > of this ADR (type ramp, emerald palette, `>_` identity) is unaffected.
+
 ## What this does NOT change
 
 - Information architecture, the Starred / Insights / Discovery view model,
