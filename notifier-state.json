@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "fabcf7868414b815041ecf2b2a8079a478c3dc24"
+    "last_commit_sha": "13cfb6c8e78c2cc6860367e3dd61758ee25ba7ba"
   },
   "pending": [],
   "deliveries": [
@@ -856,6 +856,12 @@
       "notification_key": "awesome_stars:google/anneal:R_kgDOV6fAmg",
       "status": "sent",
       "completed_at": "2026-12-10T19:52:09.232Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:anshpay/simbox:R_kgDOWLcHvQ",
+      "status": "sent",
+      "completed_at": "2026-12-12T04:17:14.881Z",
       "detail": null
     }
   ]
