@@ -73,7 +73,7 @@ Adopt a conservative Portfolio-family alignment:
   >   `#0a0d0c`. It drops the old `<title>` and `<text>`; the page title is
   >   unchanged.
   > - Each repository carries its own copy; none fetches another at run time,
-  >   and nothing is added to the CSP (`img-src 'self'`). A new version is a
+  >   and the CSP is unchanged (`img-src 'self' data:`). A new version is a
   >   new file name (`secc-mark.v2.svg`) carried to every repository in the
   >   same change. `features/identity/brand-assets.test.ts` pins both digests;
   >   M3-ID-2/3 and the favicon-wiring tests were rewritten to this contract.
