@@ -25020,6 +25020,30 @@
         "prompt_version": "classify-v1",
         "generated_at": "2026-12-08T19:25:58Z"
       }
+    },
+    {
+      "node_id": "R_kgDOWHbvzw",
+      "category": "libraries-frameworks",
+      "tags": [
+        "cli",
+        "library",
+        "terminal"
+      ],
+      "summary": "A TypeScript library for building fast terminal user-interface apps. A view function draws the whole screen from your state while the library handles keys, paste, mouse, Unicode widths, and screen diffing. The same file runs on Node.js 24+ and can compile to a single native executable.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "61bef3dc3970a5c0f2eea9baee0b3830538234f8",
+        "repo_metadata_sha256": "14b7cd1742d7a22c7638234391f06e5b47df7ecd083a063b586aed233cf97539",
+        "fingerprint": "5712844136975eec6f5b2d1ad336d27a4d2bbf8ae16c2cde67d8e097f27eb067"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": "informational-only",
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-12T02:22:39Z"
+      }
     }
   ]
 }
