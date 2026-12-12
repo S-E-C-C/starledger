@@ -18396,6 +18396,30 @@
       }
     },
     {
+      "node_id": "R_kgDOSOtMJg",
+      "category": "libraries-frameworks",
+      "tags": [
+        "editor",
+        "library",
+        "markdown"
+      ],
+      "summary": "A native macOS Markdown editor component written in Swift, built on TextKit 2 and bridged to SwiftUI. It provides live styling, wiki-style links, syntax-highlighted code blocks, LaTeX rendering, embedded images, and extensible delimiter and directive syntax, shipped as Swift Package Manager library products.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "49f5d61e2b341ff7e953c2a7fcf3980308d708fe",
+        "repo_metadata_sha256": "cabea0357a3d55323d4638422dc02c623fa089ac07afa256c7356e67beb637dc",
+        "fingerprint": "d0debecb19300bf698f9817b6bcd3cf4e56c2418bdd1b1df92fb52b3754b6bc6"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-12T01:23:54Z"
+      }
+    },
+    {
       "node_id": "R_kgDOSPdiBQ",
       "category": "developer-tools",
       "tags": [
@@ -24004,6 +24028,29 @@
       }
     },
     {
+      "node_id": "R_kgDOV6fAmg",
+      "category": "developer-tools",
+      "tags": [
+        "cli",
+        "testing"
+      ],
+      "summary": "Anneal is a formal verifier for Rust that checks programs against specifications written in Lean 4, extending compile-time guarantees to unsafe code and developer-defined contracts. It produces a human-readable receipt of what is proven, assumed, or unverified, and confines soundness-critical logic to a small auditable trusted computing base.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "94e85002b7c4e48d73c8785585988c1f8d9505d0",
+        "repo_metadata_sha256": "a9edbc7adcd9ab635fcdb0b469e7e08265a1bdac24c3f809d5b012199718223f",
+        "fingerprint": "ed02938e32d54b6700e6b43a28eb468750fa081bb27f3175cb8cef6b776a5d16"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-12T01:23:54Z"
+      }
+    },
+    {
       "node_id": "R_kgDOV7A9Fg",
       "category": "ai-ml",
       "tags": [
@@ -24024,6 +24071,30 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-12-05T15:24:48Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOV809AQ",
+      "category": "libraries-frameworks",
+      "tags": [
+        "frontend",
+        "gui",
+        "library"
+      ],
+      "summary": "A Rust port of the shadcn/ui component set for the NSH (Native Shell) framework, providing the same components, variants, sizes and look drawn with native views on macOS, iOS, Android, Windows, Linux and the web. It ships as a single crate usable from both Rust applications and TSX applications.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "0f5755d27239a0b740048493dab92e6ece1069ab",
+        "repo_metadata_sha256": "c4c0be0ae4aeaf4d81ca47b15d2ed88a66f672233c0e546a46903126201bd095",
+        "fingerprint": "8647a818bc651d01b29ba01d939b0097819402a509c04301622778ffdccadc5d"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-12T01:23:54Z"
       }
     },
     {
@@ -24249,6 +24320,30 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-10-30T12:56:08Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVMXA6Q",
+      "category": "developer-tools",
+      "tags": [
+        "cli",
+        "library",
+        "testing"
+      ],
+      "summary": "Ephyra is a property-based testing library for Rust that combines coverage-guided search with generator rewriting: given a set of properties it writes a test-case generator and iteratively optimizes it to reach new regions of the code. It ships a library and a command-line tool, and has been used to find bugs in SQLite, PostgreSQL and other systems.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "dee01ec9d10b4d9e2360a18124e786c48ced4442",
+        "repo_metadata_sha256": "ca0038a2fe926c05378e914a860fdb265031dde9cf42f6d039a8156b7046810b",
+        "fingerprint": "e44e442683a859ce7d47a1dc001e7f79a7e8db0715f94074b4399599b3736394"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-12T01:23:54Z"
       }
     },
     {
@@ -24496,6 +24591,33 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-30T00:24:24Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVaDe5w",
+      "category": "ai-ml",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "bot",
+        "cli",
+        "llm",
+        "self-hosted"
+      ],
+      "summary": "pi-durable-bot (Pots) is an open-source, self-hosted AI personal agent that runs inside chat apps such as Slack, Discord, Telegram, Feishu/Lark, WeChat and email. It uses your own AI subscription, an API key, or a local model, acts proactively from its own computer, keeps a durable memory across channels, and resumes work after a crash.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "e02e4599d42e0accad764099a900814c6acdfd7b",
+        "repo_metadata_sha256": "1e55cbf885a9e34c40a18483d65fbcfebd7cfdde61dbafbcead971c86f7aeaad",
+        "fingerprint": "2309639c98cc3c1861549b0f6f78c1acf57e3a4c57788b418a25a51eb0c471c2"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-12T01:23:54Z"
       }
     },
     {
