@@ -52,6 +52,32 @@ Adopt a conservative Portfolio-family alignment:
   §14 ruling F-1 "favicon accent is the static `#0969da`"). The
   owner-ratified M3-ID-1/2/3 tests and the favicon-wiring grammar/colour
   tests were rewritten deliberately to the new contract.
+
+  > **Amended (2026-12-12): the shared SECC mark (brand v1).** The `>_` is
+  > no longer text set in the visitor's monospace font (which drew it
+  > differently on every system) but one drawn SVG shared byte for byte with
+  > secc.dev, the Portfolio and AI Arena (owner decision of 2026-12-12):
+  >
+  > - `apps/dashboard/public/brand/secc-mark.v1.svg` — 30 × 27, 402 B, sha256
+  >   `45dc58a289162926c99b64970d100f37c2a4dde4add5ef1098744f1927c84720`: the
+  >   outlines of `>` and `_` in JetBrains Mono 2.211 at weight 700 (the
+  >   Portfolio's self-hosted font; OFL-1.1, no font file is shipped), glyphs
+  >   `#27a97c`, on the family's green-black tile `#0a0d0c` with a `#242c28`
+  >   border. `.brand-mark` is now an `<img alt="">` of
+  >   `${BASE_URL}brand/secc-mark.v1.svg`, drawn at 37 × 33 (the old chip's
+  >   width, so the wordmark does not move). The tile is dark in both themes:
+  >   in light mode the mark is a dark chip beside the dark wordmark.
+  > - `apps/dashboard/public/favicon.svg` — 32 × 32, radius 7, 349 B, sha256
+  >   `2b9c9617c91d5e74948d1408d4851c9146d5edb88ec90f9de17f37a7cbb81b96`: the
+  >   same outlines at weight 800 (sized for 16 and 32 px), `#35e0a1` on
+  >   `#0a0d0c`. It drops the old `<title>` and `<text>`; the page title is
+  >   unchanged.
+  > - Each repository carries its own copy; none fetches another at run time,
+  >   and nothing is added to the CSP (`img-src 'self'`). A new version is a
+  >   new file name (`secc-mark.v2.svg`) carried to every repository in the
+  >   same change. `features/identity/brand-assets.test.ts` pins both digests;
+  >   M3-ID-2/3 and the favicon-wiring tests were rewritten to this contract.
+
 - **`← Portfolio` return link** connects the family. It is **opt-in** via the
   build-time `VITE_PORTFOLIO_URL` variable (fed from the `PORTFOLIO_URL`
   Actions repo variable in `pages.yml`), never hardcoded in product source — so

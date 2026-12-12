@@ -41,8 +41,9 @@ hue but darkens the accent so link text clears 4.5:1 on white.
 
 Bright `--accent` is reserved for things the visitor **acts on or has
 selected**: links, hover/focus affordances, active/selected state, filled
-buttons, and the focus ring. Everything passive — the `>_` brand mark,
-AI/skill/discovery provenance rules and badges, primary skill-category badges,
+buttons, and the focus ring. Everything passive — the `>_` brand mark (drawn
+in the dark `--accent-muted` value since 2026-12-12), AI/skill/discovery
+provenance rules and badges, primary skill-category badges,
 the "Candidate" status badge — uses `--accent-muted`. Do not promote a passive
 element to the bright accent because it feels important.
 
@@ -95,8 +96,9 @@ ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`
   the prior neutral border (dark 1.58:1 vs 1.55:1; light 1.63:1 vs 1.45:1) so
   dense-card scannability is not reduced. (Portfolio's two-token subtle/strong
   system is consolidated to one for the denser UI.)
-- **Radii preserved:** 6px controls, 8px containers, 999px pills, 3px on the
-  `>_` mark. Not flattened — the geometry is StarLedger's own.
+- **Radii preserved:** 6px controls, 8px containers, 999px pills; the `>_`
+  mark's corners are drawn into the shared SVG (since 2026-12-12). Not
+  flattened — the geometry is StarLedger's own.
 - **Elevation preserved:** StarLedger's restrained `rgb(... / 0.09–0.12)`
   card/toolbar shadows are unchanged.
 
@@ -113,9 +115,14 @@ var(--focus); outline-offset: 2px }`. The 2px offset shows the surface behind
 
 ## `>_ StarLedger` identity
 
-- The `>_` prompt glyph (`.brand-mark`, `--accent-muted`, mono, bordered box) +
-  the `StarLedger` wordmark. Decorative mark (`aria-hidden`); the `<h1>` is the
-  only accessible name. The favicon is the emerald `>_` on a dark tile.
+- The SECC `>_` mark + the `StarLedger` wordmark. Since 2026-12-12 the mark is
+  the shared drawn SVG `public/brand/secc-mark.v1.svg` (the same bytes as on
+  secc.dev, the Portfolio and AI Arena): `>_` as JetBrains Mono outlines in
+  `#27a97c` (the dark `--accent-muted`) on the green-black tile `#0a0d0c` with
+  a `#242c28` border, drawn at 37 × 33 in both themes. Decorative (`alt=""`);
+  the `<h1>` is the only accessible name. The favicon is the shared drawn icon:
+  the emerald `#35e0a1` `>_` on a `#0a0d0c` rounded tile. Digests and sources:
+  ADR-005, amendment of 2026-12-12.
 
 ## starledger-template parity
 
