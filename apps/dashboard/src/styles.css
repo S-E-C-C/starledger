@@ -171,18 +171,15 @@ input[type='radio'] {
   gap: 0.6rem;
 }
 
-/* `>_` prompt mark (ADR-005): muted-emerald, mono, in a small bordered box. The
-   single accent binding on the identity (M3-ID-2); the wordmark inherits body --fg. */
+/* The SECC `>_` mark (ADR-005, amended 2026-12-12): a drawn SVG (public/brand/
+   secc-mark.v1.svg) that carries its own colours — muted emerald `>_` on the
+   family's green-black tile, in both themes — instead of text in the visitor's
+   monospace font. 37 x 33: the old chip's width, so the wordmark does not move. */
 .brand-mark {
+  display: block;
   flex: 0 0 auto;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: 1.15rem;
-  line-height: 1;
-  color: var(--accent-muted);
-  border: 1px solid var(--border);
-  border-radius: 3px;
-  padding: 0.1rem 0.4rem;
+  width: 37px;
+  height: 33px;
 }
 
 .dataset-status {
