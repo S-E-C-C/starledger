@@ -312,12 +312,17 @@ export function RepositoryView({
       <header className="dashboard-head">
         <div className="brand-row">
           <div className="brand-identity">
-            {/* `>_` prompt mark — StarLedger joins the Portfolio product family.
-                Decorative (aria-hidden); the adjacent <h1> is the accessible name
-                (M3-ID-3). Muted emerald via `.brand-mark { color: var(--accent-muted) }`. */}
-            <span className="brand-mark" aria-hidden="true">
-              {'>_'}
-            </span>
+            {/* The SECC `>_` mark (brand v1, ADR-005 amendment 2026-12-12): one drawn SVG
+                shared byte for byte with secc.dev, the Portfolio and AI Arena, served from
+                this site's own base. Decorative (alt=""); the adjacent <h1> is the only
+                accessible name (M3-ID-3). Sized on the element and in `.brand-mark`. */}
+            <img
+              className="brand-mark"
+              src={`${import.meta.env.BASE_URL}brand/secc-mark.v1.svg`}
+              width={37}
+              height={33}
+              alt=""
+            />
             <div>
               <h1>StarLedger</h1>
               <p>Search, sort, and filter your GitHub stars.</p>

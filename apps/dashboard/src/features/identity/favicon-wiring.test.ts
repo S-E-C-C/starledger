@@ -45,7 +45,7 @@ describe('M3 identity — favicon wiring parsed from index.html (M3-ID-4, F-B)',
   });
 });
 
-describe('M3 identity — favicon.svg parsed as SVG: the `>_` prompt glyph in emerald (supersedes Concept-B + the F-1 blue accent; see ADR-005)', () => {
+describe('M3 identity — favicon.svg parsed as SVG: the shared SECC `>_` icon, drawn as outlines (brand v1; ADR-005, amended 2026-12-12)', () => {
   const doc = new DOMParser().parseFromString(faviconSrc, 'image/svg+xml');
   const els = [...doc.querySelectorAll('*')];
   const attrsOf = (el: Element) =>
@@ -72,13 +72,13 @@ describe('M3 identity — favicon.svg parsed as SVG: the `>_` prompt glyph in em
     }
   });
 
-  it('uses ONLY the fixed element vocabulary — svg/title/rect/text; no <style>/<filter>/<image>/<g>/<path>/<line>/etc.', () => {
-    const ALLOWED = new Set(['svg', 'title', 'rect', 'text']);
+  it('uses ONLY the fixed element vocabulary — svg/rect/path; no <text> (no font behind the icon), no <style>/<filter>/<image>/<g>/<use>/etc.', () => {
+    const ALLOWED = new Set(['svg', 'rect', 'path']);
     expect(els.length).toBeGreaterThan(0);
     for (const el of els) expect(ALLOWED.has(el.tagName.toLowerCase())).toBe(true);
   });
 
-  it('is the canonical `>_` favicon — a dark rounded tile + the emerald `>_` glyph, exact parsed attribute maps (iii/iv)', () => {
+  it('is the canonical shared icon — a dark rounded tile + the emerald `>_` outlines, exact parsed attribute maps (iii/iv)', () => {
     // Fixed asset: pin the root attrs, the child order, and each shape's full parsed map.
     expect(doc.querySelectorAll('svg')).toHaveLength(1);
     expect(
@@ -87,32 +87,29 @@ describe('M3 identity — favicon.svg parsed as SVG: the `>_` prompt glyph in em
           .filter((a) => a.name !== 'xmlns')
           .map((a) => [a.name, a.value]),
       ),
-    ).toEqual({ viewBox: '0 0 32 32', width: '32', height: '32' });
+    ).toEqual({ viewBox: '0 0 32 32' });
     expect([...doc.documentElement.children].map((el) => el.tagName.toLowerCase())).toEqual([
-      'title',
       'rect',
-      'text',
+      'path',
     ]);
-    doc.querySelectorAll('title, rect, text').forEach((el) => expect(el.children.length).toBe(0));
-    // The tile: a full-bleed dark rounded rect.
+    doc.querySelectorAll('rect, path').forEach((el) => expect(el.children.length).toBe(0));
+    // The tile: a full-bleed rounded square in the family's green-black.
     expect(attrsOf(doc.querySelector('rect')!)).toEqual({
       width: '32',
       height: '32',
       rx: '7',
-      fill: '#080b0a',
+      fill: '#0a0d0c',
     });
-    // The glyph: the emerald `>_`, bold, monospace, centred.
-    const text = doc.querySelector('text')!;
-    expect(text.textContent?.trim()).toBe('>_');
-    expect(text.getAttribute('fill')).toBe('#35e0a1');
-    expect(text.getAttribute('font-weight')).toBe('700');
-    expect(text.getAttribute('text-anchor')).toBe('middle');
-    expect((text.getAttribute('font-family') ?? '').toLowerCase()).toMatch(/mono/);
-    expect(text.getAttribute('x')).toBe('16');
-    expect(text.getAttribute('y')).toBe('22');
+    // The glyphs: `>` and `_` as JetBrains Mono outlines (weight 800, font units under
+    // one transform), so every browser draws the same shapes — no font is involved.
+    expect(attrsOf(doc.querySelector('path')!)).toEqual({
+      fill: '#35e0a1',
+      transform: 'matrix(.0205 0 0 -.0205 3.5975 20.6175)',
+      d: 'M70 49L70 185L346 306Q366 315 388 321Q410 327 423 329Q410 331 388 336.5Q366 342 346 351L70 472L70 609L530 401L530 258ZM660-165L660-25L1140-25L1140-165Z',
+    });
   });
 
-  it('paints ONLY the two static brand colours — tile #080b0a + emerald #35e0a1; no inline style, no other hue', () => {
+  it('paints ONLY the two static brand colours — tile #0a0d0c + emerald #35e0a1; no inline style, no other hue', () => {
     const paints: string[] = [];
     for (const el of els) {
       expect(el.getAttribute('style')).toBeNull();
@@ -122,7 +119,7 @@ describe('M3 identity — favicon.svg parsed as SVG: the `>_` prompt glyph in em
       }
     }
     expect(paints.length).toBeGreaterThan(0);
-    for (const p of paints) expect(['#080b0a', '#35e0a1', 'none']).toContain(p);
+    for (const p of paints) expect(['#0a0d0c', '#35e0a1', 'none']).toContain(p);
     // The emerald accent is actually used (the identity colour, not just the tile).
     expect(paints).toContain('#35e0a1');
   });

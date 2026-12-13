@@ -70,29 +70,33 @@ describe('RepositoryView', () => {
     expect(screen.getAllByRole('heading', { name: 'StarLedger' })).toHaveLength(1);
   });
 
-  it('M3-ID-2: the inline mark is the `>_` prompt glyph — a decorative text span, no SVG, no nested element, no inline paint (supersedes the Concept-B grammar, ADR-005)', () => {
+  it('M3-ID-2: the inline mark is the shared SECC `>_` SVG (brand v1) — an <img> of the base-relative file, its size on the element, no inline paint (ADR-005, amended 2026-12-12)', () => {
     const { container } = renderView();
     const mark = container.querySelector('.brand-mark');
     expect(mark).toBeTruthy();
-    // The identity mark is now a plain text glyph, not an SVG drawing.
-    expect(mark!.tagName.toLowerCase()).toBe('span');
+    // One drawn file shared with secc.dev, the Portfolio and AI Arena: an image, not text or inline SVG.
+    expect(mark!.tagName.toLowerCase()).toBe('img');
     expect(container.querySelector('svg.brand-mark')).toBeNull();
-    // Exactly the `>_` prompt, and no child elements.
-    expect(mark!.textContent).toBe('>_');
+    // Served from this site's own base (import.meta.env.BASE_URL: `/` here, `/starledger/` on Pages).
+    expect(mark!.getAttribute('src')).toBe(`${import.meta.env.BASE_URL}brand/secc-mark.v1.svg`);
+    // The size is set on the element, so the header does not move while it loads.
+    expect(mark!.getAttribute('width')).toBe('37');
+    expect(mark!.getAttribute('height')).toBe('33');
     expect(mark!.children).toHaveLength(0);
-    // No inline paint channel — colour/font come only from the stylesheet tokens.
+    expect(mark!.textContent).toBe('');
+    // No inline paint channel — the drawing carries its own colours.
     expect(mark!.getAttribute('style')).toBeNull();
-    expect(mark!.getAttribute('color')).toBeNull();
     expect(mark!.outerHTML).not.toMatch(/#[0-9a-fA-F]{3,8}\b/);
     expect(mark!.outerHTML).not.toMatch(/\b(?:rgb|hsl)a?\(/i);
   });
 
-  it('M3-ID-2 (CSS): `.brand-mark` is the muted-emerald mono glyph — `color: var(--accent-muted)` + `font-family: var(--font-mono)` (the WINNING rendered paint is the browser gate, ADR-005)', () => {
+  it('M3-ID-2 (CSS): `.brand-mark` sizes the image at 37 x 33 and sets no text paint (the shared drawing carries its colours; the RENDERED mark is the browser gate, ADR-005)', () => {
     // Light source-regression, NOT a cascade proof (jsdom cannot compute the cascade).
     const css = readFileSync(resolve(import.meta.dirname, '../../styles.css'), 'utf8');
     const rule = css.match(/\.brand-mark\s*\{[^}]*\}/)?.[0] ?? '';
-    expect(rule).toMatch(/\bcolor:\s*var\(--accent-muted\)/);
-    expect(rule).toMatch(/\bfont-family:\s*var\(--font-mono\)/);
+    expect(rule).toMatch(/\bwidth:\s*37px/);
+    expect(rule).toMatch(/\bheight:\s*33px/);
+    expect(rule).not.toMatch(/\b(?:color|font-family|font-size|border|padding):/);
   });
 
   it('M3-ID-3: the mark is decorative and the wordmark is the ONLY accessible "StarLedger" — no duplicate accessible name leaks into the header (F-A)', () => {
@@ -100,13 +104,15 @@ describe('RepositoryView', () => {
     const header = container.querySelector<HTMLElement>('header');
     expect(header).toBeTruthy();
     const mark = container.querySelector('.brand-mark')!;
-    // Purely decorative — contributes no accessible name.
-    expect(mark.getAttribute('aria-hidden')).toBe('true');
+    // Purely decorative — an empty alt contributes no accessible name and takes the
+    // image out of the accessibility tree (no redundant aria-hidden or description).
+    expect(mark.getAttribute('alt')).toBe('');
     expect(mark.getAttribute('role')).toBeNull();
     expect(mark.getAttribute('aria-label')).toBeNull();
+    expect(mark.getAttribute('title')).toBeNull();
     expect(screen.queryByRole('img')).toBeNull();
-    // Exactly one heading AND one "StarLedger" text node in the header (the `>_`
-    // glyph is not "StarLedger", so it adds no second accessible name).
+    // Exactly one heading AND one "StarLedger" text node in the header (the mark
+    // is an image with no text, so it adds no second accessible name).
     expect(within(header!).getAllByRole('heading', { name: 'StarLedger' })).toHaveLength(1);
     expect(within(header!).getAllByText('StarLedger')).toHaveLength(1);
     expect(

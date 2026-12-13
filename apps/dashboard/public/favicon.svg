@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <title>StarLedger</title>
-  <rect width="32" height="32" rx="7" fill="#080b0a" />
-  <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#35e0a1" text-anchor="middle">&gt;_</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0a0d0c"/><path fill="#35e0a1" transform="matrix(.0205 0 0 -.0205 3.5975 20.6175)" d="M70 49L70 185L346 306Q366 315 388 321Q410 327 423 329Q410 331 388 336.5Q366 342 346 351L70 472L70 609L530 401L530 258ZM660-165L660-25L1140-25L1140-165Z"/></svg>
