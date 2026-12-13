@@ -18151,6 +18151,31 @@
       }
     },
     {
+      "node_id": "R_kgDOSK6S5Q",
+      "category": "media-creative",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "cli",
+        "game"
+      ],
+      "summary": "Agent skill and Python toolkit that turns a text prompt into game-ready 2D sprite sheets, transparent PNG frames and animated GIFs. It generates a master still, makes one image-to-video clip per action, then keys, loops, retimes and packages every frame for Godot, Aseprite or web game engines.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "dcd30104dda5b0af18730616fcfbd1ab2d645ca7",
+        "repo_metadata_sha256": "7732d555a3576e5f3627048c2eb8fc14475465a103480213d1421c7b913b2b06",
+        "fingerprint": "4bd9ce5b33a28303f5d7361d75f7550bd62da7b52b72c76059ee6aa53dd73c6f"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-12T21:23:33Z"
+      }
+    },
+    {
       "node_id": "R_kgDOSKO1KA",
       "category": "ai-ml",
       "tags": [
@@ -24967,6 +24992,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-12-05T15:24:48Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVxJCjA",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "dashboard",
+        "plugin",
+        "self-hosted"
+      ],
+      "summary": "A local-first, agent- and model-agnostic system that lets any coding agent produce editable artifacts such as slides, UI designs, design systems, whiteboards, spreadsheets, dashboards, docs and motion, saved as plain local files. A local daemon opens each in a browser editor to edit, comment and export, then sends comments back to the agent.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "0c87953d4ffe67fff1e514f9a324c9a55bf971f4",
+        "repo_metadata_sha256": "ec489b981df20e0a1f8c7167c1897b6d7343e96862d6673975f4695be492314c",
+        "fingerprint": "80d5f2070b51c8ff8f3a226d1cae8331072ff690963a9de4803bed25ce62a5f1"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-12T21:23:33Z"
       }
     },
     {
