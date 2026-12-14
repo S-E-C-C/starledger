@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "13cfb6c8e78c2cc6860367e3dd61758ee25ba7ba"
+    "last_commit_sha": "f979468106af3bfa675bcf3dcaf42bbc4f8ffbcf"
   },
   "pending": [],
   "deliveries": [
@@ -838,6 +838,24 @@
       "notification_key": "awesome_stars:anshpay/simbox:R_kgDOWLcHvQ",
       "status": "sent",
       "completed_at": "2026-12-12T04:17:14.881Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:ephemeral-ai-lab/layerfs:R_kgDOTztgSg",
+      "status": "sent",
+      "completed_at": "2026-12-14T01:01:54.710Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:githubnext/projections:R_kgDOVtuyCQ",
+      "status": "sent",
+      "completed_at": "2026-12-14T01:01:54.710Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:x86sim/x86sim:R_kgDOVa-6mg",
+      "status": "sent",
+      "completed_at": "2026-12-14T01:01:54.710Z",
       "detail": null
     }
   ]
