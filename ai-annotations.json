@@ -24819,6 +24819,31 @@
       }
     },
     {
+      "node_id": "R_kgDOVinoqQ",
+      "category": "mobile",
+      "tags": [
+        "ai-agents",
+        "api",
+        "cli",
+        "plugin"
+      ],
+      "summary": "An open-source toolkit for AI coding agents to build indie mobile apps across iOS, Expo, React Native, and Flutter. Shipped as an Agent Skill, Claude Code plugin, and MCP server, it bundles UI style and motion references, paywall and App Store ASO data, ad teardowns, a 520k-app market database, and an offline preflight CLI that scans projects for App Store review issues.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "5e3c72f30410d7314460b2d17b39e9ba0caa51a0",
+        "repo_metadata_sha256": "837f13220e8384b6bf26d8c7a56ab494560a0d4770c370cbb34918a4c2bf12b4",
+        "fingerprint": "4daa0f529d8346fb307dcd13ee78478407fa1e1b55c58bbf39abbcf5d96c278d"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-16T16:28:22Z"
+      }
+    },
+    {
       "node_id": "R_kgDOVjQW5g",
       "category": "developer-tools",
       "tags": [
