@@ -8,16 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "7fa09f75579efd075338a359c1f7f66f5349fa47"
+    "last_commit_sha": "9c9cceb0497e5cf348c20e6a05731ff597232cf5"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:felinics/memoh:R_kgDOQ4MU5w",
-      "status": "sent",
-      "completed_at": "2026-09-17T07:44:53.141Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:jetsquirrel/cloudbridge:R_kgDOQhi72Q",
       "status": "sent",
@@ -862,6 +856,12 @@
       "notification_key": "awesome_stars:thinksmart-systems/cadio:R_kgDOWMl78g",
       "status": "sent",
       "completed_at": "2026-12-14T15:45:25.925Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:jberkel/sqlite.swift:MDEwOlJlcG9zaXRvcnkyNDc5NzU1Mw==",
+      "status": "sent",
+      "completed_at": "2026-12-16T18:01:30.420Z",
       "detail": null
     }
   ]
