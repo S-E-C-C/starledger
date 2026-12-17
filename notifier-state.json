@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "9c9cceb0497e5cf348c20e6a05731ff597232cf5"
+    "last_commit_sha": "dd7e608ab24eff9b60658c8bc2f665d90e82cae5"
   },
   "pending": [],
   "deliveries": [
@@ -856,6 +856,18 @@
       "notification_key": "awesome_stars:jberkel/sqlite.swift:MDEwOlJlcG9zaXRvcnkyNDc5NzU1Mw==",
       "status": "sent",
       "completed_at": "2026-12-16T18:01:30.420Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:aditya1404sal/wasmdroid:R_kgDOWIo6qQ",
+      "status": "sent",
+      "completed_at": "2026-12-17T13:18:07.899Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:reylosql/kyber:R_kgDOVf1SFw",
+      "status": "sent",
+      "completed_at": "2026-12-17T13:18:07.899Z",
       "detail": null
     }
   ]
