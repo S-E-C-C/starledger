@@ -13,12 +13,6 @@
   "pending": [],
   "deliveries": [
     {
-      "notification_key": "awesome_stars:jetsquirrel/cloudbridge:R_kgDOQhi72Q",
-      "status": "sent",
-      "completed_at": "2026-09-18T05:58:35.863Z",
-      "detail": null
-    },
-    {
       "notification_key": "awesome_stars:robbietilton/compositor:R_kgDOUd-wKA",
       "status": "sent",
       "completed_at": "2026-09-19T05:58:49.393Z",
