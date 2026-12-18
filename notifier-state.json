@@ -8,16 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "dd7e608ab24eff9b60658c8bc2f665d90e82cae5"
+    "last_commit_sha": "21195e71f889d0e6b89a760c411cd78bcd21d08d"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:robbietilton/compositor:R_kgDOUd-wKA",
-      "status": "sent",
-      "completed_at": "2026-09-19T05:58:49.393Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:tencentcloud/octop:R_kgDOTRrGxQ",
       "status": "sent",
