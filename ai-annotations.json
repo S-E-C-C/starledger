@@ -24716,6 +24716,30 @@
       }
     },
     {
+      "node_id": "R_kgDOVa-6mg",
+      "category": "developer-tools",
+      "tags": [
+        "cli",
+        "desktop-app",
+        "testing"
+      ],
+      "summary": "x86Sim runs Apple's unmodified iOS, iPadOS, tvOS, watchOS and visionOS simulators on an ordinary x86-64 Linux PC with no Mac required. It fetches the runtimes from Apple, translates their arm64 code to x86-64, and draws Metal through Vulkan so developers can build, run, test and debug apps on Linux.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "031afe3b192aa519921fd7e361af44f22b9a3883",
+        "repo_metadata_sha256": "cb220e081baa6485dcee8c6de23df7edb7c9f432c09035e159ca9666df0beabc",
+        "fingerprint": "d93774fb6a1224f51c18ef7f2208a0945bb3bfecbcab6d292434c333e650597b"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T12:29:54Z"
+      }
+    },
+    {
       "node_id": "R_kgDOVaDe5w",
       "category": "ai-ml",
       "tags": [
@@ -24865,6 +24889,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-30T00:24:24Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOVf1SFw",
+      "category": "developer-tools",
+      "tags": [
+        "backend",
+        "database",
+        "real-time",
+        "sdk"
+      ],
+      "summary": "Kyber is a Postgres extension that makes any SELECT query live, including joins, aggregates, CTEs and window functions. A background worker decodes the write-ahead log and pushes row-level changes on commit with no polling. Subscribers use ordinary SQL from any driver or a first-party TypeScript driver, and row-level security is preserved.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "b6820608d77e0c76a6fae34feb16456ad111ee65",
+        "repo_metadata_sha256": "90f0575a5758ac8891276d3457a7af6589653c295699068c660f07db40fc6445",
+        "fingerprint": "fb348aa84cf2e5ce7114910350ba2be32af0b3143de9ee3a1fe834f367346854"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T12:29:54Z"
       }
     },
     {
@@ -25117,6 +25166,28 @@
       }
     },
     {
+      "node_id": "R_kgDOVtuyCQ",
+      "category": "developer-tools",
+      "tags": [
+        "visualization"
+      ],
+      "summary": "Projections is an early prototype from GitHub Next for building repeatable, customizable representations of a codebase and its changes, such as module dependencies, service architectures, database schemas and security policies. Each projection combines an extractor, a comparator and a browser renderer to help review pull requests and understand systems.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "f86a5df7863a7ee8814c556694cf24fe3c501a9c",
+        "repo_metadata_sha256": "415b2f1a80630784be14758e21693225ca068a00a22c87044c9583334fafd67d",
+        "fingerprint": "f6a8af2611c4050808f550fbc817a94719c03bc42ec313ef272cb597611680ab"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T12:29:54Z"
+      }
+    },
+    {
       "node_id": "R_kgDOVxJCjA",
       "category": "developer-tools",
       "tags": [
@@ -25139,6 +25210,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-12-12T21:23:33Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWEDUzw",
+      "category": "self-hosted-homelab",
+      "tags": [
+        "desktop-app",
+        "networking",
+        "real-time",
+        "self-hosted"
+      ],
+      "summary": "TailRemote is a lightweight native remote desktop host for macOS, Windows and Omarchy that streams your screen peer-to-peer over Tailscale or a LAN using WebRTC and hardware HEVC. At roughly half a megabyte it needs no cloud account or third-party relay, and any browser connects over the encrypted tunnel at up to 120 frames per second.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "3e2185774e50624691c226d6458753e782bf908b",
+        "repo_metadata_sha256": "b8d25949f7b91d78abd936136881e1c61d9995c3d5d2c029e2e0259ea39bb580",
+        "fingerprint": "91edd1045c53091e8d2a5f9161dfff6ebdb8da4f672d1e19d9e911549ff0b963"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T12:29:54Z"
       }
     },
     {
@@ -25215,6 +25311,26 @@
         "model_label": "informational-only",
         "prompt_version": "classify-v1",
         "generated_at": "2026-12-12T02:22:39Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWIo6qQ",
+      "category": "developer-tools",
+      "tags": [],
+      "summary": "wasmdroid runs Android 15, 16 and 17 based on LineageOS entirely in a browser tab on a real Linux kernel compiled to WebAssembly. You pick a version, install your own APKs or apps from Aurora Store through microG, browse the web, move files in and out, and open a root terminal, with each phone saved locally in the browser.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "ec7d19cc2ce6f4baf84d5fafecdceeaa67134fa9",
+        "repo_metadata_sha256": "09f34e4ec15929c1c4365eeb11356d9f79e0a0384025172f2a7787ccf906f7e9",
+        "fingerprint": "7523f3c915dd2b7c45c611e0be4f086ade0bac477105592b29e6a75618516655"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T12:29:54Z"
       }
     }
   ]
