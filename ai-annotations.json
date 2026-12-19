@@ -25332,6 +25332,82 @@
         "prompt_version": "classify-v1",
         "generated_at": "2026-12-19T12:29:54Z"
       }
+    },
+    {
+      "node_id": "R_kgDOWLcHvQ",
+      "category": "developer-tools",
+      "tags": [
+        "automation",
+        "cli",
+        "orchestration",
+        "self-hosted",
+        "testing",
+        "workflow"
+      ],
+      "summary": "Open-source Python CLI and execution fabric for building, testing, and comparing iOS and Android apps across Linux simulators and team Macs. Runs declarative workflows and visual sweeps, verifies build artifacts by SHA-256, and records portable traces with offline HTML reports.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "b569f5a3bfe1387831490df8c2aea59829595d80",
+        "repo_metadata_sha256": "f9f91cd398099260cb42f9f5352f94489100816fa0b33ad3e4f68e3488abbba5",
+        "fingerprint": "00edcad19fdf931886fd1ce308914f772e2f2acb9f44a685b61f67a3b2e30224"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T13:31:13Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWMl78g",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "cli",
+        "desktop-app",
+        "library"
+      ],
+      "summary": "Open-source 3D CAD system written in Rust with a desktop app, a headless CLI, and a pure-Rust B-Rep and NURBS geometry kernel. Supports design-as-code through a typed Rust DSL, STEP/STL/3MF exchange, Git-reviewable edits, and an MCP bridge for AI agents.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "cd7ab135864ac0318fa9f62728382b0e64149713",
+        "repo_metadata_sha256": "6f9065bd5e8ca3cca693600c2dac36eeca8c6e706fa718ab0a1c51d56c5cc209",
+        "fingerprint": "b22ed5e9077d7be3a82e8eecbeb27e75c95cdace52be1062a3aebe8ce3e9ab1e"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T13:31:13Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWXTwag",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "llm"
+      ],
+      "summary": "Research-preview Rust-like, dependently-typed programming language for end-to-end formal verification of programs, from source down to x86 executables. Includes a compiler with verified backends, the AnTT proof assistant and dependent type theory, and a formal model of x86 and Linux.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "5577fa036f0353fc485451c99d62ad8ed332d6de",
+        "repo_metadata_sha256": "77ad81f624f6650a8eab6f54ded986bda544fae639985f27a1180f77d14afcfd",
+        "fingerprint": "3e38b5019ef9011b793cf6cf01f3c80907013b709897acc0da920b3431dbca30"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T13:31:13Z"
+      }
     }
   ]
 }
