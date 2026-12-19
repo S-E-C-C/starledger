@@ -1267,6 +1267,30 @@
       }
     },
     {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyNDc5NzU1Mw==",
+      "category": "libraries-frameworks",
+      "tags": [
+        "database",
+        "library",
+        "orm"
+      ],
+      "summary": "A type-safe, Swift-language layer over SQLite3 offering a pure-Swift interface, an optional-aware SQL expression builder, a chainable lazy-executing query layer, automatic type handling, and parameter binding. It supports full-text search, schema query and migration, WAL mode configuration, and SQLCipher encryption via Swift Package Manager.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "2efb5fc675f500ab0b255dacb39dd6b232aa3d80",
+        "repo_metadata_sha256": "623f3c0e4d7df95d999b1740fc2846ccca0aa616872108173f9392aa57aeac49",
+        "fingerprint": "ce4f4018225cfee5d5a038b78269725e7b02b818acf80dab4e508308a682d8ad"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T11:31:03Z"
+      }
+    },
+    {
       "node_id": "MDEwOlJlcG9zaXRvcnkyNTQ4MzI3OTk=",
       "category": "security-privacy",
       "tags": [
@@ -14589,6 +14613,30 @@
       }
     },
     {
+      "node_id": "R_kgDORYd6dg",
+      "category": "security-privacy",
+      "tags": [
+        "ai-agents",
+        "documentation",
+        "llm"
+      ],
+      "summary": "A community-maintained, open-source library of hundreds of structured cybersecurity skills for AI agents, spanning dozens of security domains and mapped to six industry frameworks including MITRE ATT&CK, NIST CSF, MITRE ATLAS, and D3FEND. It follows an open agent-skills standard and is intended for use across many AI coding platforms.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "ee312db777ce725044da973a9a37b0fa022a7d3a",
+        "repo_metadata_sha256": "fb76da5f04013c7dc097c99d985b0884d872cd561e8cfe59ad3ffa782299fcf1",
+        "fingerprint": "64ebc47605768fc5894cd0d6733f09593456c096c88b26cdfc637e58cd579975"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T11:31:03Z"
+      }
+    },
+    {
       "node_id": "R_kgDORYpFTw",
       "category": "developer-tools",
       "tags": [
@@ -19081,6 +19129,33 @@
       }
     },
     {
+      "node_id": "R_kgDOShxvdw",
+      "category": "developer-tools",
+      "tags": [
+        "dashboard",
+        "desktop-app",
+        "llm",
+        "monitoring",
+        "real-time",
+        "self-hosted"
+      ],
+      "summary": "A local-first desktop application with multi-device sync that tracks token usage, costs, rate limits, and sessions across more than fifty AI coding tools such as Claude Code, Codex, and Cursor. It surfaces live data and historical trends through the main window, menu bar, system tray, screen-edge docks, and native widgets.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "5a8a8be27dd62f9e8d290d1356d7be3eae344427",
+        "repo_metadata_sha256": "9fd30861d34ae56d1424d4060b1a2c7ced2b6f10e91e1a2e81cfaf599e4d20f1",
+        "fingerprint": "33b4aa5a56895c9ef2f3fc1ca7834d2103387bc17a29ada707d7aed376d021e9"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T11:31:03Z"
+      }
+    },
+    {
       "node_id": "R_kgDOSi9aBg",
       "category": "developer-tools",
       "tags": [
@@ -22670,6 +22745,28 @@
       }
     },
     {
+      "node_id": "R_kgDOTztgSg",
+      "category": "devops-infrastructure",
+      "tags": [
+        "ai-agents"
+      ],
+      "summary": "A Rust filesystem substrate that gives each agent a complete, writable workspace layered over shared committed history without copying the base. Agents work in parallel, commit changes as deduplicated content-addressable checkpoints, and can branch, rewind, or merge that history, with a copy-on-write FUSE design and heavy storage deduplication.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "71d45f52d8ed3ddb75a4a57d32c33ac39f60954b",
+        "repo_metadata_sha256": "5953467273ec1e1eec221d7b48ac9804f4e3441eeba0b388464af4b4b680aaff",
+        "fingerprint": "d008235145d3f43de1cfc0c329c61468c322e3af0cf4020f4aa61f4b85f1bac0"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T11:31:03Z"
+      }
+    },
+    {
       "node_id": "R_kgDOU-TOoA",
       "category": "mobile",
       "tags": [
@@ -23975,6 +24072,31 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-11-30T18:26:58Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOV1jn1Q",
+      "category": "data-analytics",
+      "tags": [
+        "database",
+        "desktop-app",
+        "llm",
+        "visualization"
+      ],
+      "summary": "A local-first desktop app, the DuckDB User eXperience, for exploring and analysing data files with DuckDB. It answers plain-language questions using a model that runs on your own computer, provides a SQL editor with live preview, column statistics, and query-execution insight, and embeds the official DuckDB command-line client, all without sending data off the machine.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "1d41533a03e0a2cd850353ebdae73562ab9ef3c3",
+        "repo_metadata_sha256": "4c624a8d8f712123dc9268111871c683665649b5a9b57f6527033f58b26f841f",
+        "fingerprint": "445a2816ee5a3f40293b7d84bad30bae8619faae61b9039b4fff28f8de57b11b"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-19T11:31:03Z"
       }
     },
     {
