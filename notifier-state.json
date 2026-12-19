@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "21195e71f889d0e6b89a760c411cd78bcd21d08d"
+    "last_commit_sha": "f01c73f5d7f77f73b8e820dbf9808f05dd7793db"
   },
   "pending": [],
   "deliveries": [
@@ -862,6 +862,18 @@
       "notification_key": "awesome_stars:reylosql/kyber:R_kgDOVf1SFw",
       "status": "sent",
       "completed_at": "2026-12-17T13:18:07.899Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:anthropics/rattle:R_kgDOWXTwag",
+      "status": "sent",
+      "completed_at": "2026-12-19T06:21:42.233Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:duckdb/dux:R_kgDOV1jn1Q",
+      "status": "sent",
+      "completed_at": "2026-12-19T06:21:42.233Z",
       "detail": null
     }
   ]
