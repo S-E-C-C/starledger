@@ -8,16 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "f01c73f5d7f77f73b8e820dbf9808f05dd7793db"
+    "last_commit_sha": "787617590e07fd76a193b64981d525a20933110b"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:zai-org/zcode:R_kgDOUicD1g",
-      "status": "sent",
-      "completed_at": "2026-09-21T06:25:48.806Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:google/ax:R_kgDOR1BXBQ",
       "status": "sent",
@@ -868,6 +862,18 @@
       "notification_key": "awesome_stars:duckdb/dux:R_kgDOV1jn1Q",
       "status": "sent",
       "completed_at": "2026-12-19T06:21:42.233Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:bndrwe/bob:R_kgDOWY8TsA",
+      "status": "sent",
+      "completed_at": "2026-12-20T06:29:44.140Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:walidboulanouar/freefall:R_kgDOWTsu2g",
+      "status": "sent",
+      "completed_at": "2026-12-20T06:29:44.140Z",
       "detail": null
     }
   ]
