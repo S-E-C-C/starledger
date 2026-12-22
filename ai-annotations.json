@@ -22126,33 +22126,6 @@
       }
     },
     {
-      "node_id": "R_kgDOTdghvA",
-      "category": "data-analytics",
-      "tags": [
-        "backend",
-        "database",
-        "rest-api",
-        "search",
-        "self-hosted",
-        "vector-database"
-      ],
-      "summary": "A search engine written in Rust that treats S3 object storage as the source of truth and local NVMe as a cache, so compute nodes are disposable. It offers BM25, k-nearest-neighbor, and hybrid search behind an Elasticsearch-shaped HTTP API, and ships as a self-hosted Docker image with Python, TypeScript, Go, and Rust clients.",
-      "source": {
-        "kind": "readme",
-        "readme_path": "README.md",
-        "readme_oid": "f59001eb9c82f6419404e81f08753bdbb4f2e4df",
-        "repo_metadata_sha256": "0eab748df9cd1535a7f59b1cde62ba904b19aec5035326ef3411a1eb31edccb5",
-        "fingerprint": "e9f74efbaee8141d1647efeb9d285bed89b688b29a41f507240deef326f5c5f6"
-      },
-      "generation": {
-        "executor_kind": "claude-routine",
-        "execution_profile_version": "agent-v1",
-        "model_label": null,
-        "prompt_version": "classify-v1",
-        "generated_at": "2026-12-05T15:24:48Z"
-      }
-    },
-    {
       "node_id": "R_kgDOTdj7sw",
       "category": "developer-tools",
       "tags": [
