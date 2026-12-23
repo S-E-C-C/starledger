@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "3f7c2bae92c4b5871980f596d3dafd960fc4e3db"
+    "last_commit_sha": "0d514d537dbf2e49570376102128edd42dca2067"
   },
   "pending": [],
   "deliveries": [
@@ -868,6 +868,48 @@
       "notification_key": "awesome_stars:stencil-hq/tern:R_kgDOWMJ0PQ",
       "status": "sent",
       "completed_at": "2026-12-21T09:08:48.197Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:dropshelf/dropshelf:R_kgDOV4HTng",
+      "status": "sent",
+      "completed_at": "2026-12-23T10:16:05.535Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:githubnext/pdd-kit:R_kgDOWMvu_Q",
+      "status": "sent",
+      "completed_at": "2026-12-23T10:16:05.535Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:guangyiding/oppo-pad-mini-macos-release:R_kgDOWV4AxQ",
+      "status": "sent",
+      "completed_at": "2026-12-23T10:16:05.535Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:onejs/one:R_kgDOKaxGOw",
+      "status": "sent",
+      "completed_at": "2026-12-23T10:16:05.535Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:plannotator/artifact-server:R_kgDOUDEatw",
+      "status": "sent",
+      "completed_at": "2026-12-23T10:16:05.535Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:shellus/phonelink:R_kgDOWZEZ3w",
+      "status": "sent",
+      "completed_at": "2026-12-23T10:16:05.535Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:unixnu/unixnu:R_kgDOVPbxGw",
+      "status": "sent",
+      "completed_at": "2026-12-23T10:16:05.535Z",
       "detail": null
     }
   ]
