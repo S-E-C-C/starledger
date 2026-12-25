@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "e1d7fc4567b52fb13618ad7bd20c8448e9275c81"
+    "last_commit_sha": "b6b48fc7f2e08a768febfecd38b9ae25467cfa00"
   },
   "pending": [],
   "deliveries": [
@@ -922,6 +922,48 @@
       "notification_key": "awesome_stars:xiaoduoya/openblocks-ui:R_kgDOWeoJgg",
       "status": "sent",
       "completed_at": "2026-12-24T11:36:46.894Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:ag-ui-protocol/ag-ui:R_kgDOOmBWgw",
+      "status": "sent",
+      "completed_at": "2026-12-25T14:02:19.202Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:anomalyco/blood:R_kgDOWQMImA",
+      "status": "sent",
+      "completed_at": "2026-12-25T14:02:19.202Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:cam396/projectmalum:R_kgDOVwBpyw",
+      "status": "sent",
+      "completed_at": "2026-12-25T14:02:19.202Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:cosmo/pectin:R_kgDOWVPdZA",
+      "status": "sent",
+      "completed_at": "2026-12-25T14:02:19.202Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:google-gemini/demolab:R_kgDOVQvlIg",
+      "status": "sent",
+      "completed_at": "2026-12-25T14:02:19.202Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:lakr233/vphone-cli:R_kgDORZbd0w",
+      "status": "sent",
+      "completed_at": "2026-12-25T14:02:19.202Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:yetone/alma:R_kgDOWgHWwQ",
+      "status": "sent",
+      "completed_at": "2026-12-25T14:02:19.202Z",
       "detail": null
     }
   ]
