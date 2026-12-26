@@ -13,18 +13,6 @@
   "pending": [],
   "deliveries": [
     {
-      "notification_key": "awesome_stars:feizhululu/real-api-pricing:R_kgDOUPhxzQ",
-      "status": "sent",
-      "completed_at": "2026-09-27T08:16:28.193Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:google/artemis:R_kgDOT3oQWg",
-      "status": "sent",
-      "completed_at": "2026-09-27T08:16:28.193Z",
-      "detail": null
-    },
-    {
       "notification_key": "awesome_stars:oblien/openship:R_kgDORfd_4g",
       "status": "sent",
       "completed_at": "2026-09-28T07:00:52.050Z",
