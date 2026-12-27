@@ -8,22 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "b6b48fc7f2e08a768febfecd38b9ae25467cfa00"
+    "last_commit_sha": "9bc24ff4eb5ba1a9354204623d0c3f5f4e2579a5"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:oblien/openship:R_kgDORfd_4g",
-      "status": "sent",
-      "completed_at": "2026-09-28T07:00:52.050Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:yetone/magpie:R_kgDOUns_9A",
-      "status": "sent",
-      "completed_at": "2026-09-28T07:00:52.050Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:anthropics/financial-services:R_kgDORXFZgQ",
       "status": "sent",
@@ -952,6 +940,12 @@
       "notification_key": "awesome_stars:yetone/alma:R_kgDOWgHWwQ",
       "status": "sent",
       "completed_at": "2026-12-25T14:02:19.202Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:zseven-w/op-studio:R_kgDORSNAUQ",
+      "status": "sent",
+      "completed_at": "2026-12-27T08:56:18.258Z",
       "detail": null
     }
   ]
