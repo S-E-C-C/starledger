@@ -23276,6 +23276,30 @@
       }
     },
     {
+      "node_id": "R_kgDOUIsJ-Q",
+      "category": "media-creative",
+      "tags": [
+        "ai-agents",
+        "api",
+        "plugin"
+      ],
+      "summary": "Experimental Blender 5.0+ Python extension that brings Scenario's AI image, video, 3D, PBR material, audio and 360 environment generation into the viewport. Scene captures and selected meshes serve as inputs, and a local MCP server exposes it to agents. It requires a Scenario account and API access, and generations consume Creative Units.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "e4e219e0faf20a6a46aa65861d8b4488c866392f",
+        "repo_metadata_sha256": "d393a68e4e4581a2c36cba991de58651d5dd646c7152b836b7db36556433f6f7",
+        "fingerprint": "9b23fdc40aecd0e5a0debde4f76b32f29ab069d4d3aa50ca16ec269fb4e6c328"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-28T15:31:19Z"
+      }
+    },
+    {
       "node_id": "R_kgDOUJjnOw",
       "category": "developer-tools",
       "tags": [
@@ -25380,6 +25404,76 @@
         "model_label": null,
         "prompt_version": "classify-v1",
         "generated_at": "2026-12-19T13:31:13Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWaQ3pQ",
+      "category": "media-creative",
+      "tags": [
+        "cli"
+      ],
+      "summary": "A Python teaching sample that uses only the standard library to generate walking and running gait for a fictional 27-joint skeleton, producing walk, run and mix BVH motion files plus CSV tables of knee angle and ground contact for import into Blender. It needs no network or account and is not intended for medical gait analysis.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "81462604c45e904d63ae3368d69d5167b0c29cd7",
+        "repo_metadata_sha256": "8b71b54be9fc60508593cd12b2ede50767f7c022f294509eac5388825625deff",
+        "fingerprint": "70821e7a90dc3d96f018314471aa7d36f8466f6404b5422488b53bed4114fa92"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-28T15:31:19Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWhzeCQ",
+      "category": "media-creative",
+      "tags": [
+        "ai-agents",
+        "workflow"
+      ],
+      "summary": "A Blender character animation and rigging skill for AI coding agents such as Codex, Cursor, Claude Code and Gemini CLI, installed with npx skills. It guides an agent to build a scene from a brief, turn a reference into editable motion, or repair a rig that loses its shape, and ships prompt templates, guides and a worked orc example.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "da653fb5f8aaa3185e73ceba99d6c9dc774de594",
+        "repo_metadata_sha256": "d0a3ba5552a7b37f4cd5a896b993c714934bc4bc7b7103bd82e1fd2841e957ba",
+        "fingerprint": "aa8514ffaaf0c2529f61095aaf6158766de8240c7627d3abc57b7cfd264582ed"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-28T15:31:19Z"
+      }
+    },
+    {
+      "node_id": "R_kgDOWjSdbg",
+      "category": "media-creative",
+      "tags": [
+        "ai-agents",
+        "cli",
+        "game",
+        "search"
+      ],
+      "summary": "A Python tool, usable standalone or as a Claude Code skill, that searches the free NVIDIA SimReady 3D asset catalog in Chinese, then decimates meshes, merges and compresses textures, and exports game-ready glTF for three.js, Blender, Unity or Godot. It ships collision bodies and three.js placement code but not the 3D asset files themselves.",
+      "source": {
+        "kind": "readme",
+        "readme_path": "README.md",
+        "readme_oid": "9d2df78e2438b17f81c1fdc1999fd9f76cd14bb5",
+        "repo_metadata_sha256": "ec388a4191b73f08ce772e6cff86e7c7869c5280a39f4a03e57f814bfb3e8d29",
+        "fingerprint": "8bcf05591e4de3269bea3a1f77d5346a0fd7319c9a4249197d35c5b0fcdc3322"
+      },
+      "generation": {
+        "executor_kind": "claude-routine",
+        "execution_profile_version": "agent-v1",
+        "model_label": null,
+        "prompt_version": "classify-v1",
+        "generated_at": "2026-12-28T15:31:19Z"
       }
     }
   ]
