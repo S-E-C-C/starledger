@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "9bc24ff4eb5ba1a9354204623d0c3f5f4e2579a5"
+    "last_commit_sha": "8afd8affeda9d08a4ed17a9b3e94ebffc0f2a0c5"
   },
   "pending": [],
   "deliveries": [
@@ -946,6 +946,36 @@
       "notification_key": "awesome_stars:zseven-w/op-studio:R_kgDORSNAUQ",
       "status": "sent",
       "completed_at": "2026-12-27T08:56:18.258Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:ashhart/orbit:R_kgDOWjtg5w",
+      "status": "sent",
+      "completed_at": "2026-12-28T09:53:52.918Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:jdx/arbitre:R_kgDOU73bVg",
+      "status": "sent",
+      "completed_at": "2026-12-28T09:53:52.918Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:openai/openai-live-esp32:R_kgDOU9VEuQ",
+      "status": "sent",
+      "completed_at": "2026-12-28T09:53:52.918Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:rysana-os/ftlc:R_kgDOWhh9Gg",
+      "status": "sent",
+      "completed_at": "2026-12-28T09:53:52.918Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:thisnick/agent-wechat:R_kgDORGC2cw",
+      "status": "sent",
+      "completed_at": "2026-12-28T09:53:52.918Z",
       "detail": null
     }
   ]
