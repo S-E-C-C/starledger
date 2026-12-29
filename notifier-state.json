@@ -8,34 +8,10 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "8afd8affeda9d08a4ed17a9b3e94ebffc0f2a0c5"
+    "last_commit_sha": "e459037f343937f635a855f7d61b225da19c2ae9"
   },
   "pending": [],
   "deliveries": [
-    {
-      "notification_key": "awesome_stars:anthropics/financial-services:R_kgDORXFZgQ",
-      "status": "sent",
-      "completed_at": "2026-09-30T06:47:31.201Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:cloudflare/forge:R_kgDOUkEwGg",
-      "status": "sent",
-      "completed_at": "2026-09-30T06:47:31.201Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:reviu-dev/reviu:R_kgDOQtPVOQ",
-      "status": "sent",
-      "completed_at": "2026-09-30T06:47:31.201Z",
-      "detail": null
-    },
-    {
-      "notification_key": "awesome_stars:shadcn-labs/pdfcn:R_kgDOT1NsbQ",
-      "status": "sent",
-      "completed_at": "2026-09-30T06:47:31.201Z",
-      "detail": null
-    },
     {
       "notification_key": "awesome_stars:thinkwatchproject/thinkwatch-lite:R_kgDOUX_v6g",
       "status": "sent",
@@ -976,6 +952,12 @@
       "notification_key": "awesome_stars:thisnick/agent-wechat:R_kgDORGC2cw",
       "status": "sent",
       "completed_at": "2026-12-28T09:53:52.918Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:deeix-ai/winc:R_kgDOViSSUg",
+      "status": "sent",
+      "completed_at": "2026-12-29T12:41:18.813Z",
       "detail": null
     }
   ]
