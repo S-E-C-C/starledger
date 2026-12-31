@@ -6339,33 +6339,6 @@
       }
     },
     {
-      "node_id": "R_kgDONsXMew",
-      "category": "ai-ml",
-      "tags": [
-        "ai-agents",
-        "automation",
-        "cli",
-        "desktop-app",
-        "gui",
-        "llm"
-      ],
-      "summary": "UI-TARS-desktop is an open-source multimodal AI agent stack shipping Agent TARS and a desktop application. It brings GUI-agent and vision capabilities to the terminal, computer, and browser through a CLI and web UI, integrating cutting-edge multimodal language models with agent infrastructure and MCP server support.",
-      "source": {
-        "kind": "readme",
-        "readme_path": "README.md",
-        "readme_oid": "f0212726e09f5b83f136b5e69b615f4a4fe858ca",
-        "repo_metadata_sha256": "edfafd6d2b43d2280b21f7f269c2d52919416e9cad841568b0bd102ad4626703",
-        "fingerprint": "d708c29eba2f2360ed66e2f2f3a6bd7bce279488f6750b5e2c69437f77cc6c39"
-      },
-      "generation": {
-        "executor_kind": "claude-routine",
-        "execution_profile_version": "agent-v1",
-        "model_label": null,
-        "prompt_version": "classify-v1",
-        "generated_at": "2026-07-17T14:23:04Z"
-      }
-    },
-    {
       "node_id": "R_kgDONtA4cw",
       "category": "devops-infrastructure",
       "tags": [
