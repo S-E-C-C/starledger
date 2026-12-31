@@ -8,7 +8,7 @@
     "paths": [
       "README.md"
     ],
-    "last_commit_sha": "e459037f343937f635a855f7d61b225da19c2ae9"
+    "last_commit_sha": "195bf85e48e2318cf539888b23a1fd6618b63d68"
   },
   "pending": [],
   "deliveries": [
@@ -958,6 +958,30 @@
       "notification_key": "awesome_stars:deeix-ai/winc:R_kgDOViSSUg",
       "status": "sent",
       "completed_at": "2026-12-29T12:41:18.813Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:anomalyco/switchblade:R_kgDOWlhilQ",
+      "status": "sent",
+      "completed_at": "2026-12-31T15:21:54.702Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:firecrawl/firecrawl-blood:R_kgDOWlRrBQ",
+      "status": "sent",
+      "completed_at": "2026-12-31T15:21:54.702Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:nassim-arifette/mobile-runner:R_kgDOWYKC4w",
+      "status": "sent",
+      "completed_at": "2026-12-31T15:21:54.702Z",
+      "detail": null
+    },
+    {
+      "notification_key": "awesome_stars:nativeshellcloud/nsh-o11y:R_kgDOV5nVxg",
+      "status": "sent",
+      "completed_at": "2026-12-31T15:21:54.702Z",
       "detail": null
     }
   ]
